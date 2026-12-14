@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="芯片">
+<defs>
+  <linearGradient id="chips-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8e9"/><stop offset="1" stop-color="#d9ceb8"/></linearGradient>
+  <linearGradient id="chips-metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f0e4"/><stop offset=".55" stop-color="#b5beb6"/><stop offset="1" stop-color="#778780"/></linearGradient>
+  <linearGradient id="chips-copper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2bd83"/><stop offset=".55" stop-color="#c87b4d"/><stop offset="1" stop-color="#925538"/></linearGradient>
+  <linearGradient id="chips-glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9f6f2"/><stop offset="1" stop-color="#72c5d3"/></linearGradient>
+</defs>
+<ellipse cx="32" cy="54" rx="21" ry="5.5" fill="#554b3e" opacity=".17"/>
+<g stroke="#49443c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(32 32)">
+    <rect x="-15" y="-15" width="30" height="30" rx="4" fill="url(#chips-glass)" stroke="#49443c" stroke-width="2.4"/>
+    <rect x="-8" y="-8" width="16" height="16" rx="2" fill="#4c879b" stroke="#49443c" stroke-width="1.8"/>
+    <path d="M-10-15v-6M-1015v6M-15-10h-6M15-10h6" stroke="#49443c" stroke-width="2.4"/><path d="M-3-15v-6M-315v6M-15-3h-6M15-3h6" stroke="#49443c" stroke-width="2.4"/><path d="M4-15v-6M415v6M-154h-6M154h6" stroke="#49443c" stroke-width="2.4"/>
+    <path d="M-4-3h8v7h-8Z" fill="#a9e0df" stroke="none"/></g>
+</g>
+</svg>

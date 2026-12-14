@@ -1,0 +1,83 @@
+<section id="arena-shell" class="arena-shell hidden" aria-label="八人工业竞技">
+  <header class="arena-topbar">
+    <div class="arena-brand"><span class="arena-brand-mark">微</span><div><strong>微型工坊</strong><small>8 人工业竞技</small></div></div>
+    <div class="arena-turn-block"><span>回合</span><b id="arena-turn">1</b></div>
+    <div class="arena-elim-block"><span>下次淘汰</span><b id="arena-elim-countdown">11 回合</b><small id="arena-elim-detail">末位将被淘汰</small></div>
+    <div class="arena-resources" id="arena-resources"></div>
+    <div class="arena-top-actions">
+      <button id="arena-view-all" class="arena-icon-btn" type="button" title="本方/全图">全图</button>
+      <button id="arena-help" class="arena-icon-btn" type="button" title="玩法">?</button>
+      <button id="arena-menu" class="arena-icon-btn" type="button" title="返回主菜单">⌂</button>
+    </div>
+  </header>
+
+  <aside class="arena-leaderboard" aria-label="实时排行榜">
+    <div class="arena-panel-title"><span>排行榜</span><small>分数 · 订单</small></div>
+    <div id="arena-ranks" class="arena-ranks"></div>
+    <div class="arena-rank-foot">同分依次比较订单数、资金、资产</div>
+  </aside>
+
+  <main class="arena-stage">
+    <svg id="arena-board" class="arena-board" role="application" aria-label="竞技地图"></svg>
+    <div id="arena-map-hint" class="arena-map-hint"></div>
+    <div id="arena-toast" class="arena-toast" role="status" aria-live="polite"></div>
+    <div class="arena-stage-actions">
+      <button id="arena-zoom-out" type="button" aria-label="缩小">−</button>
+      <button id="arena-zoom-in" type="button" aria-label="放大">＋</button>
+      <button id="arena-end-turn" class="arena-end-turn" type="button">结束回合 <kbd>空格</kbd></button>
+    </div>
+  </main>
+
+  <aside class="arena-sidebar">
+    <section class="arena-order-card">
+      <div class="arena-panel-title"><span>当前订单</span><small id="arena-order-number">第 1 单</small></div>
+      <div id="arena-order-reward" class="arena-order-reward"></div>
+      <div id="arena-order-needs" class="arena-order-needs"></div>
+      <button id="arena-deliver" class="arena-deliver" type="button">交付订单</button>
+    </section>
+    <section class="arena-build-card">
+      <div class="arena-panel-title"><span>建造</span><small id="arena-selected-info">先选择地块</small></div>
+      <div id="arena-build-list" class="arena-build-list"></div>
+    </section>
+    <section id="arena-cell-actions" class="arena-cell-actions hidden"></section>
+  </aside>
+</section>
+
+<div id="arena-modal-backdrop" class="arena-modal-backdrop hidden">
+  <section id="arena-auction-modal" class="arena-modal hidden" role="dialog" aria-modal="true" aria-labelledby="arena-auction-title">
+    <div class="arena-modal-kicker">地产拍卖</div>
+    <h2 id="arena-auction-title">淘汰者厂区竞价</h2>
+    <p id="arena-auction-desc"></p>
+    <div class="arena-auction-price"><span>当前价</span><b id="arena-auction-price">0</b><small id="arena-auction-leader">等待首位出价</small></div>
+    <div id="arena-auction-log" class="arena-auction-log"></div>
+    <div class="arena-auction-actions">
+      <button id="arena-bid" class="arena-primary-btn" type="button">加价</button>
+      <button id="arena-pass" class="arena-secondary-btn" type="button">放弃竞拍</button>
+      <button id="arena-auction-continue" class="arena-primary-btn hidden" type="button">继续经营</button>
+    </div>
+  </section>
+
+  <section id="arena-result-modal" class="arena-modal hidden" role="dialog" aria-modal="true" aria-labelledby="arena-result-title">
+    <div class="arena-modal-kicker" id="arena-result-kicker">本局结束</div>
+    <h2 id="arena-result-title">第 1 名</h2>
+    <p id="arena-result-desc"></p>
+    <div id="arena-result-stats" class="arena-result-stats"></div>
+    <div class="arena-auction-actions">
+      <button id="arena-result-restart" class="arena-primary-btn" type="button">再来一局</button>
+      <button id="arena-result-menu" class="arena-secondary-btn" type="button">返回主菜单</button>
+    </div>
+  </section>
+
+  <section id="arena-help-modal" class="arena-modal hidden" role="dialog" aria-modal="true" aria-labelledby="arena-help-title">
+    <div class="arena-modal-kicker">经营手册</div>
+    <h2 id="arena-help-title">八人竞技怎么玩</h2>
+    <div class="arena-help-body">
+      <p><b>目标：</b>8 人同图经营，累计订单分排名；第 12 回合首次淘汰末位，之后每 8 回合淘汰一人，直到仅剩 1 人。</p>
+      <p><b>订单：</b>没有期限。第 n 单固定 300n 分、280+120(n−1) 金；交付后立刻接下一单，越快交付越容易进入高分订单。落后者更容易抽到现有产线能完成的订单。</p>
+      <p><b>扩张：</b>先买与自己邻接的森林。红色边界是其他工坊主的辖区，不能越过；竞得被淘汰者的相邻地产后，这段红线会消失。</p>
+      <p><b>竞拍：</b>淘汰者的已购土地和建筑打包拍卖，底价为累计购地与建筑投入的 50%。只有接壤者能优先竞拍；无人接壤时全员可拍。</p>
+      <p><b>经营：</b>建筑开工即扣款并占用施工电力；注意原料、电力、污染和集群加成。污染总量达到 20 层会罚款并禁止当回合交付。</p>
+    </div>
+    <div class="arena-auction-actions"><button id="arena-help-close" class="arena-primary-btn" type="button">明白了</button></div>
+  </section>
+</div>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320">
+<defs>
+  <linearGradient id="assembler-roof" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d2c0ec"/><stop offset="1" stop-color="#a18ac8"/></linearGradient>
+  <linearGradient id="assembler-left" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a18ac8"/><stop offset="1" stop-color="#76619e"/></linearGradient>
+  <linearGradient id="assembler-right" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a18ac8"/><stop offset="1" stop-color="#76619e"/></linearGradient>
+  <linearGradient id="assembler-metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e5e4d9"/><stop offset=".55" stop-color="#aeb8b2"/><stop offset="1" stop-color="#7e8d88"/></linearGradient>
+  <filter id="assembler-shadow" x="-30%" y="-40%" width="160%" height="190%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<ellipse cx="161" cy="263" rx="96" ry="25" fill="#554b3e" opacity=".17" filter="url(#assembler-shadow)"/>
+<g stroke="#49443c" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+  <!-- hand-cut concrete plot -->
+  <path d="M55 213 Q57 207 65 204 L151 158 Q160 153 170 158 L262 207 Q268 211 262 216 L171 267 Q161 272 151 266 L58 219 Q52 216 55 213Z" fill="#d8d1c0"/>
+  <path d="M66 211 L160 163 L252 211 L161 259Z" fill="#eee8db" stroke-width="2.2" stroke-dasharray="6 5"/>
+  <path d="M75 222 l20 10 M229 224 l18-10 M146 254 l14 7" fill="none" stroke="#b4a893" stroke-width="2"/>
+  <g transform="translate(0 0)">
+  <!-- left wall -->
+  <path d="M77 157 L157 199 L157 244 L78 203 Q74 200 75 194 L77 157Z" fill="url(#assembler-left)"/>
+  <!-- right wall -->
+  <path d="M157 199 L241 155 L242 201 L163 244 Q158 247 157 244Z" fill="url(#assembler-right)"/>
+  <!-- roof -->
+  <path d="M73 155 L157 111 Q161 109 166 112 L245 154 Q250 157 244 160 L161 204 Q157 207 152 203 L75 162 Q69 158 73 155Z" fill="url(#assembler-roof)"/>
+  <path d="M83 157 L160 117 L234 156 L158 196Z" fill="none" stroke="#f0e4fa" stroke-width="2.2" opacity=".65"/>
+  <path d="M89 176 l25 13 v20 l-25-13Z" fill="#596d68" stroke-width="2.4"/>
+  <path d="M93 181 l17 9 M93 187 l17 9" fill="none" stroke="#b8d6cb" stroke-width="2"/>
+  <path d="M177 202 l20-10 v27 l-20 10Z" fill="#5b655f" stroke-width="2.4"/>
+  <path d="M207 187 l22-11 v18 l-22 11Z" fill="#f2d98b" stroke-width="2.3"/>
+  <path d="M211 190 l14-7 M211 196 l14-7" fill="none" stroke="#8c7651" stroke-width="1.8"/>
+  <path d="M82 202 l16 8 M135 230 l13 7 M172 235 l17-9" fill="none" stroke="#f0e4fa" stroke-width="2" opacity=".7"/>
+  <circle cx="146" cy="218" r="2.3" fill="#49443c" stroke="none"/><circle cx="88" cy="190" r="2" fill="#49443c" stroke="none"/>
+</g>
+  <!-- roof assembly line -->
+  <path d="M102 145 L159 115 L211 143 L154 174Z" fill="#8875af"/>
+  <path d="M111 145 L159 120 L201 143 L153 168Z" fill="#d8d4c9" stroke-width="2.5"/>
+  <path d="M121 146 l31-16 M137 155 l31-16 M153 163 l31-16" stroke="#8d9188" stroke-width="5"/>
+  <g transform="translate(160 132)">
+    <path d="M0 24 L4 2 L18-5 L23 2 L12 10 L10 29Z" fill="#e1b85e"/>
+    <circle cx="10" cy="4" r="8" fill="#f0cd76"/>
+    <path d="M17 0 L34-13 L42-7 L26 8Z" fill="#d8a94d"/>
+    <path d="M37-10 l10-4 4 7-10 6 M45-6 l5 12" fill="none" stroke="#4e5149" stroke-width="4"/>
+  </g>
+  <path d="M119 143 l14-7 13 7-14 8Z" fill="#c6a6df" stroke-width="2"/><path d="M119 143 v12 l13 7 v-12Z" fill="#9678b1" stroke-width="2"/><path d="M132 150 l14-8 v12 l-14 8Z" fill="#7d659b" stroke-width="2"/>
+  <path d="M178 151 l12-6 11 6-12 7Z" fill="#e0c178" stroke-width="2"/><path d="M178 151 v10 l11 6 v-10Z" fill="#b29355" stroke-width="2"/><path d="M189 157 l12-7 v10 l-12 7Z" fill="#947948" stroke-width="2"/>
+  <path d="M224 174 C246 170 247 194 226 199" fill="none" stroke="#49443c" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M224 174 C246 170 247 194 226 199" fill="none" stroke="#a5aca4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M224 174 C246 170 247 194 226 199" fill="none" stroke="#eef0e5" stroke-width="2" opacity=".65" stroke-linecap="round"/>
+  <path d="M181 207 l20-10 v16 l-20 10Z" fill="#d6c6e8" stroke-width="2.3"/>
+  <path d="M185 207 l12-6 M185 213 l12-6" stroke="#766889" stroke-width="2"/>
+  <path d="M92 193 l20 10 v14 l-20-10Z" fill="#5e5c66" stroke-width="2.3"/>
+  <circle cx="102" cy="205" r="5" fill="#8fd0b1" stroke-width="2"/>
+</g>
+</svg>

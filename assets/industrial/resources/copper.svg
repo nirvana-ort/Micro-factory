@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="铜矿石">
+<defs>
+  <linearGradient id="copper-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8e9"/><stop offset="1" stop-color="#d9ceb8"/></linearGradient>
+  <linearGradient id="copper-metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f0e4"/><stop offset=".55" stop-color="#b5beb6"/><stop offset="1" stop-color="#778780"/></linearGradient>
+  <linearGradient id="copper-copper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2bd83"/><stop offset=".55" stop-color="#c87b4d"/><stop offset="1" stop-color="#925538"/></linearGradient>
+  <linearGradient id="copper-glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9f6f2"/><stop offset="1" stop-color="#72c5d3"/></linearGradient>
+</defs>
+<ellipse cx="32" cy="54" rx="21" ry="5.5" fill="#554b3e" opacity=".17"/>
+<g stroke="#49443c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 41 L15.399999999999999 32.36 L24.16 29 L31.84 35.96 L34 43.64 L25.36 48.44 L15.040000000000001 46.76Z" fill="#b97549" stroke="#49443c" stroke-width="2.4" stroke-linejoin="round" />
+  <path d="M16.96 36.92l5.04 -3M24.64 44l4.199999999999999 -2.4000000000000004" fill="none" stroke="#d6ad8f" stroke-width="2" opacity=".65"/><path d="M28 41 L33.4 32.36 L42.16 29 L49.84 35.96 L52 43.64 L43.36 48.44 L33.04 46.76Z" fill="#c48150" stroke="#49443c" stroke-width="2.4" stroke-linejoin="round" />
+  <path d="M34.96 36.92l5.04 -3M42.64 44l4.199999999999999 -2.4000000000000004" fill="none" stroke="#ddb493" stroke-width="2" opacity=".65"/><path d="M22 29 L26.5 21.8 L33.8 19 L40.2 24.8 L42 31.2 L34.8 35.2 L26.2 33.8Z" fill="#9c684c" stroke="#49443c" stroke-width="2.4" stroke-linejoin="round" />
+  <path d="M27.8 25.6l4.2 -2.5M34.2 31.5l3.5 -2" fill="none" stroke="#c6a591" stroke-width="2" opacity=".65"/><path d="M17 36l6-4M36 35l7-5M29 25l5-3" stroke="#f0bb83" stroke-width="2"/>
+    <circle cx="45" cy="46" r="3" fill="#70a58b" stroke="none"/><circle cx="19" cy="45" r="2.4" fill="#70a58b" stroke="none"/>
+</g>
+</svg>

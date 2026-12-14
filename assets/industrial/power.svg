@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-label="发电厂">
+<defs>
+  <linearGradient id="power-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#edc49e"/><stop offset="1" stop-color="#e4aa78"/></linearGradient>
+  <linearGradient id="power-left" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bb8f71"/><stop offset="1" stop-color="#a47d62"/></linearGradient>
+  <linearGradient id="power-right" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ae8467"/><stop offset="1" stop-color="#97755c"/></linearGradient>
+  <linearGradient id="power-metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f0e4"/><stop offset=".52" stop-color="#b5beb6"/><stop offset="1" stop-color="#778780"/></linearGradient>
+  <linearGradient id="power-glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f9e6b9"/><stop offset="1" stop-color="#f4d68c"/></linearGradient>
+  <linearGradient id="power-fire" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe8a1"/><stop offset=".55" stop-color="#f5a34f"/><stop offset="1" stop-color="#d86143"/></linearGradient>
+  <filter id="power-shadow" x="-35%" y="-50%" width="170%" height="210%"><feGaussianBlur stdDeviation="5"/></filter>
+  <pattern id="power-grain" width="19" height="19" patternUnits="userSpaceOnUse">
+    <path d="M2 5l5-2M11 14l4-1M15 4l2 2M5 16l3 1" fill="none" stroke="#49443c" stroke-width=".8" opacity=".25"/>
+    <circle cx="9" cy="9" r=".7" fill="#49443c" stroke="none" opacity=".22"/>
+  </pattern>
+  <clipPath id="power-plot-clip"><path d="M47 204 Q50 199 58 195 L151 145 Q160 140 170 145 L265 196 Q276 202 268 208 L169 267 Q160 272 151 267 L51 213 Q43 209 47 204Z"/></clipPath>
+</defs>
+<ellipse cx="160" cy="253" rx="94" ry="23" fill="#554b3e" opacity=".18" filter="url(#power-shadow)" stroke="none"/>
+<g stroke="#49443c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M47 207 L151 263 L151 275 L50 220 Q43 216 47 207Z" fill="#c2b49e"/>
+  <path d="M151 263 L270 204 L269 216 L169 274 Q159 280 151 275Z" fill="#a99b86"/>
+  <path d="M47 204 Q50 199 58 195 L151 145 Q160 140 170 145 L265 196 Q276 202 268 208 L169 267 Q160 272 151 267 L51 213 Q43 209 47 204Z" fill="#e9dfcd"/>
+  <g clip-path="url(#power-plot-clip)" stroke="none" opacity=".24"><rect x="42" y="140" width="236" height="137" fill="url(#power-grain)"/></g>
+  <path d="M70 222l19 10M231 222l18-10M143 256l13 7M181 254l15-8" fill="none" stroke="#aa9c86" stroke-width="2.1" opacity=".75"/>
+  <path d="M55 211 Q102 235 151 262" fill="none" stroke="#f6efdf" stroke-width="2" opacity=".55"/>
+<g><polygon points="111,169 174,199 174,239 111,209" fill="url(#power-left)" stroke-width="3.1" />
+  <polygon points="174,199 237,169 237,209 174,239" fill="url(#power-right)" stroke-width="3.1" />
+  <polygon points="174,139 237,169 174,199 111,169" fill="url(#power-top)" stroke-width="3.1" />
+  <polygon points="174,139 237,169 174,199 111,169" fill="url(#power-grain)" stroke-width="0" opacity=".28" stroke="none"/></g><g><polygon points="103,163 174,199 174,207 103,171" fill="#a47d62" stroke-width="3.1" />
+  <polygon points="174,199 245,163 245,171 174,207" fill="#97755c" stroke-width="3.1" />
+  <polygon points="174,127 245,163 174,199 103,163" fill="url(#power-top)" stroke-width="3.3" />
+  <polygon points="174,127 245,163 174,199 103,163" fill="url(#power-grain)" stroke-width="0" opacity=".3" stroke="none"/>
+  <path d="M125.7 163 L174 139.2 L222.3 163 M125.7 163 L174 186.8 L222.3 163" fill="none" stroke="#ce9b6f" stroke-width="2" opacity=".5"/></g><polygon points="121.1,183.4 133.7,189.4 133.7,202.6 121.1,196.6" fill="url(#power-glass)" stroke-width="2.3" />
+  <line x1="127.4" y1="186.4" x2="127.4" y2="199.6" stroke="#49443c" stroke-width="1.7" /><line x1="121.1" y1="190" x2="133.7" y2="196" stroke="#49443c" stroke-width="1.7" />
+  <polygon points="122.7,185.6 132.1,190.1 132.1,192.7 122.7,188.2" fill="none" stroke-width="1.2" stroke="#faeac3" opacity=".8"/><polygon points="141.2,193 153.8,199 153.8,212.2 141.2,206.2" fill="url(#power-glass)" stroke-width="2.3" />
+  <line x1="147.5" y1="196" x2="147.5" y2="209.2" stroke="#49443c" stroke-width="1.7" /><line x1="141.2" y1="199.6" x2="153.8" y2="205.6" stroke="#49443c" stroke-width="1.7" />
+  <polygon points="142.8,195.2 152.3,199.7 152.3,202.3 142.8,197.8" fill="none" stroke-width="1.2" stroke="#faeac3" opacity=".8"/><polygon points="207.4,192.7 221.9,185.8 221.9,199 207.4,205.9" fill="url(#power-glass)" stroke-width="2.3" />
+  <line x1="214.6" y1="189.3" x2="214.6" y2="202.5" stroke="#49443c" stroke-width="1.7" /><line x1="207.4" y1="199.3" x2="221.9" y2="192.4" stroke="#49443c" stroke-width="1.7" />
+  <polygon points="209,193.4 220.3,188 220.3,190.5 209,196" fill="none" stroke-width="1.2" stroke="#faeac3" opacity=".8"/><polygon points="180.3,208 194.2,201.4 194.2,228.6 180.3,235.2" fill="#8b6c56" stroke-width="2.5" /><circle cx="192" cy="216.9" r="1.8" fill="#f1d58a" stroke-width="0" /><polygon points="114.8,202.4 170.2,228.8 170.2,231.6 114.8,205.2" fill="#7a6658" stroke-width="1.7" opacity=".8"/><polygon points="197.3,219.1 232.6,202.3 232.6,205.1 197.3,221.9" fill="#7a6658" stroke-width="1.7" opacity=".8"/><path d="M126.12 212.6l13 6M199.2 206.20000000000002l14-7" fill="none" stroke="#caa78d" stroke-width="2" opacity=".55"/><g>
+  <path d="M67 123 C76 151 73 181 55 211 Q91 230 127 211 C109 181 106 151 115 123Z" fill="url(#power-left)" stroke="#49443c" stroke-width="3"/>
+  <path d="M91 127 C99 155 99 184 127 211 Q107 221 91 220Z" fill="#97755c" stroke="none" opacity=".65"/>
+  <ellipse cx="91" cy="123" rx="25" ry="10" fill="#c9c8b9" stroke-width="3" />
+  <ellipse cx="91" cy="122" rx="18" ry="6" fill="#626b64" stroke-width="2" />
+  <path d="M62 198 Q91 212 120 198M68 186 Q91 197 114 186" fill="none" stroke="#e7e0d0" stroke-width="3"/>
+  <path d="M79 106 C66 93 102 88 89 75 M102 108 C92 95 116 92 108 80" fill="none" stroke="#b6b4a8" stroke-width="7" opacity=".46" stroke-linecap="round"/>
+  </g><g><polygon points="220,66 235,74.5 235,164.5 220,156" fill="url(#power-left)" stroke-width="2.8" />
+  <polygon points="235,74.5 250,66 250,156 235,164.5" fill="url(#power-right)" stroke-width="2.8" />
+  <polygon points="235,57.5 250,66 235,74.5 220,66" fill="url(#power-top)" stroke-width="2.8" />
+  <polygon points="235,57.5 250,66 235,74.5 220,66" fill="url(#power-grain)" stroke-width="0" opacity=".28" stroke="none"/></g><polygon points="235,52.5 254,64 235,75.5 216,64" fill="#aa8265" stroke-width="2.8" /><ellipse cx="235" cy="63" rx="8.7" ry="5.5" fill="#555a51" stroke-width="2" /><path d="M223 98.4l22 -15M223 115.5l22 -15" fill="none" stroke="#d1b29a" stroke-width="4" opacity=".7"/><path d="M232 51 C218 39 247 35 233 24 C226 16 238 12 243 8" fill="none" stroke="#a9aaa0" stroke-width="7" opacity=".43" stroke-linecap="round"/><g transform="translate(178 202)"><g><polygon points="-23.5,-20 0,-7.5 0,14.5 -23.5,2" fill="url(#power-left)" stroke-width="2.6" />
+  <polygon points="0,-7.5 23.5,-20 23.5,2 0,14.5" fill="url(#power-right)" stroke-width="2.6" />
+  <polygon points="0,-32.5 23.5,-20 0,-7.5 -23.5,-20" fill="url(#power-top)" stroke-width="2.6" />
+  <polygon points="0,-32.5 23.5,-20 0,-7.5 -23.5,-20" fill="url(#power-grain)" stroke-width="0" opacity=".28" stroke="none"/></g><path d="M1.8900000000000001 -37.64 L-9.45 -18.11 L-1.26 -18.11 L-4.41 -2.3599999999999994 L10.71 -23.78 L1.8900000000000001 -23.78Z" fill="#f3d467" stroke="#49443c" stroke-width="1.701" stroke-linejoin="round"/></g><path d="M124 195 C143 183 151 193 160 201" fill="none" stroke="#49443c" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M124 195 C143 183 151 193 160 201" fill="none" stroke="#a3ada3" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M124 195 C143 183 151 193 160 201" fill="none" stroke="#f1f1e5" stroke-width="2" opacity=".65" stroke-linecap="round"/><path d="M250 238v-37M250 207l-17-9M250 207l17-9" fill="none" stroke="#6f6250" stroke-width="4" stroke-linecap="round"/>
+    <path d="M233 198q9 8 17 0q8 8 17 0" fill="none" stroke="#5d665e" stroke-width="1.8"/></g>
+</svg>

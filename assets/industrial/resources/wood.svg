@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="木材">
+<defs>
+  <linearGradient id="wood-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8e9"/><stop offset="1" stop-color="#d9ceb8"/></linearGradient>
+  <linearGradient id="wood-metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f0e4"/><stop offset=".55" stop-color="#b5beb6"/><stop offset="1" stop-color="#778780"/></linearGradient>
+  <linearGradient id="wood-copper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2bd83"/><stop offset=".55" stop-color="#c87b4d"/><stop offset="1" stop-color="#925538"/></linearGradient>
+  <linearGradient id="wood-glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9f6f2"/><stop offset="1" stop-color="#72c5d3"/></linearGradient>
+</defs>
+<ellipse cx="32" cy="54" rx="21" ry="5.5" fill="#554b3e" opacity=".17"/>
+<g stroke="#49443c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(16 43) rotate(-27) scale(0.72)">
+  <path d="M0 -8 L31 -8 Q38 0 31 8 L0 8 Q-7 0 0 -8Z" fill="#9d7247" stroke="#49443c" stroke-width="2.5"/>
+  <path d="M9 -4 L23 -4" stroke="#bc9e7d" stroke-width="2" opacity=".65"/>
+  <ellipse cx="0" cy="0" rx="6" ry="8" fill="#d9b783" stroke="#49443c" stroke-width="2.4"/>
+  <ellipse cx="0" cy="0" rx="2.8" ry="4" fill="none" stroke="#9a7048" stroke-width="1.4"/>
+  <path d="M0 0l3-2" stroke="#8d633e" stroke-width="1.2"/>
+  </g><g transform="translate(28 46) rotate(-27) scale(0.68)">
+  <path d="M0 -8 L29 -8 Q36 0 29 8 L0 8 Q-7 0 0 -8Z" fill="#ae8150" stroke="#49443c" stroke-width="2.5"/>
+  <path d="M9 -4 L21 -4" stroke="#c8a883" stroke-width="2" opacity=".65"/>
+  <ellipse cx="0" cy="0" rx="6" ry="8" fill="#d9b783" stroke="#49443c" stroke-width="2.4"/>
+  <ellipse cx="0" cy="0" rx="2.8" ry="4" fill="none" stroke="#9a7048" stroke-width="1.4"/>
+  <path d="M0 0l3-2" stroke="#8d633e" stroke-width="1.2"/>
+  </g><g transform="translate(22 31) rotate(-27) scale(0.68)">
+  <path d="M0 -8 L30 -8 Q37 0 30 8 L0 8 Q-7 0 0 -8Z" fill="#bb8c56" stroke="#49443c" stroke-width="2.5"/>
+  <path d="M9 -4 L22 -4" stroke="#d1af87" stroke-width="2" opacity=".65"/>
+  <ellipse cx="0" cy="0" rx="6" ry="8" fill="#d9b783" stroke="#49443c" stroke-width="2.4"/>
+  <ellipse cx="0" cy="0" rx="2.8" ry="4" fill="none" stroke="#9a7048" stroke-width="1.4"/>
+  <path d="M0 0l3-2" stroke="#8d633e" stroke-width="1.2"/>
+  </g>
+</g>
+</svg>

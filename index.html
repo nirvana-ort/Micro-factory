@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>微型工坊 · 工业集群</title>
+  <link rel="stylesheet" href="styles.css?v=23">
+  <link rel="stylesheet" href="arena.css?v=23">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="order-hud">
+        <div class="brand-mini" aria-label="微型工坊">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 22 23 12l16 9-1 18H9Z" fill="#F3CF7D"/><path d="m6.5 22 16-10.2 16.8 9.8M31 15V7l6 2v9" fill="none"/><path d="M14 27h7v7h-7zM28 29h6v10h-6z" fill="#B4DDD0"/></svg>
+          <strong>微型工坊</strong>
+          <small>0.8</small>
+        </div>
+        <span class="hud-divider"></span>
+        <div class="order-main" id="order-main" data-tip="order" tabindex="0" role="group" aria-label="当前订单需求、库存和剩余回合">
+          <div class="order-heading"><span id="order-label">订单 1/3</span><b id="order-timer">剩余 18 回合</b></div>
+          <div id="order-needs" class="order-needs"></div>
+          <div class="order-sub"><span id="order-reward">+350 金 · 150 分</span><small id="order-pending" class="hidden">下回合开始新订单</small></div>
+        </div>
+        <button class="deliver-button" id="deliver-order" type="button" data-tip="deliver">交付订单</button>
+      </div>
+
+      <div class="resources-hud">
+        <div class="inventory-wrap">
+          <button class="inventory-button" id="inventory-toggle" type="button" aria-label="查看全部十种资源库存" aria-expanded="false" aria-controls="inventory-panel" data-tip="resources"><span class="inventory-grid-icon" aria-hidden="true">▦</span><span>库存</span><b id="inventory-total">0</b></button>
+          <section id="inventory-panel" class="inventory-panel hidden" aria-label="全部资源库存">
+            <header><strong>厂区库存</strong><small>结束回合时统一结算</small></header>
+            <div id="inventory-grid" class="inventory-grid"></div>
+            <p>原料 → 加工品 → 成品；共享资源按生产阶段顺序消耗。</p>
+          </section>
+        </div>
+        <div class="hud-stat gold" data-tip="gold" tabindex="0" role="group" aria-label="金币"><span>金币</span><strong id="gold-value">360</strong></div>
+        <div class="hud-stat power" id="power-hud" data-tip="power" tabindex="0" role="group" aria-label="当前电力使用量与上限"><span>电力</span><strong id="power-value">0/6</strong></div>
+        <div class="hud-stat pollution" id="pollution-hud" data-tip="pollution" tabindex="0" role="group" aria-label="全厂污染层数"><span>污染</span><strong id="pollution-value">0/20</strong></div>
+        <button class="icon-button" id="overload-button" type="button" aria-label="过载生产" data-tip="overload">×2</button>
+        <span class="hud-divider"></span>
+        <button class="icon-button" id="motion-toggle" type="button" aria-label="减少动态效果" aria-pressed="false" data-tip="motion">动</button>
+        <button class="icon-button arena-only hidden" id="arena-open-ranks" type="button" aria-label="查看八人排行榜" title="排行榜">榜</button>
+        <button class="icon-button" id="open-log" type="button" aria-label="运行日志" data-tip="log">≡</button>
+        <button class="icon-button" id="open-records" type="button" aria-label="对局记录" data-tip="records">▥<span id="record-count" class="count-badge">0</span></button>
+        <button class="icon-button" id="open-help" type="button" aria-label="游戏规则" data-tip="help">?</button>
+        <button class="icon-button" id="open-menu" type="button" aria-label="返回主菜单" title="返回主菜单">⌂</button>
+        <button class="icon-button" id="restart-game" type="button" aria-label="重新开始" data-tip="restart">↻</button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="factory-panel" aria-label="斜俯视工厂地图">
+        <div class="map-caption"><strong id="map-title">初始厂区</strong><span id="map-turn">第 1 回合</span></div>
+        <div class="map-controls">
+          <button type="button" id="zoom-out" aria-label="缩小地图" data-tip="zoom-out">−</button>
+          <button type="button" id="zoom-reset" aria-label="切换全图与我的辖区" data-tip="zoom-fit">全图</button>
+          <button type="button" id="zoom-in" aria-label="放大地图" data-tip="zoom-in">＋</button>
+        </div>
+        <div class="board-wrap"><svg id="board" class="hex-board" role="application" aria-label="八人共享六边形大地图，按住拖动平移，滚轮缩放"></svg></div>
+        <div id="map-status" class="map-status" aria-live="polite">选择地块建造，或购买相邻森林扩张 · 按住地图拖动查看其他玩家</div>
+        <div class="map-legend" data-tip="pollution-legend" tabindex="0" role="note" aria-label="建筑污染等级颜色说明"><i class="p0"></i><i class="p1"></i><i class="p2"></i><i class="p3"></i><i class="p4"></i><i class="p5"></i><span>0–5 层污染</span></div>
+        <aside id="inspector" class="floating-inspector hidden" aria-label="地块详情">
+          <button id="close-inspector" class="inspector-close" type="button" aria-label="关闭详情">×</button>
+          <div id="inspector-content"></div>
+        </aside>
+        <div id="log-drawer" class="log-drawer hidden"><div class="drawer-head"><strong>运行日志</strong><button id="close-log" type="button" aria-label="关闭日志">×</button></div><div id="log-list" class="log-list"></div></div>
+      </section>
+    </main>
+
+    <footer class="command-bar">
+      <nav class="category-tabs" aria-label="建筑分类">
+        <button class="category-tab" data-category="raw" type="button"><span>01</span>原料</button>
+        <button class="category-tab" data-category="intermediate" type="button"><span>02</span>加工</button>
+        <button class="category-tab" data-category="finished" type="button"><span>03</span>制造</button>
+        <button class="category-tab" data-category="energy" type="button"><span>04</span>能源</button>
+        <button class="category-tab" data-category="environment" type="button"><span>05</span>环保</button>
+      </nav>
+      <div class="command-right">
+        <span class="turn-heat" id="heat-value" data-tip="heat" tabindex="0" role="note" aria-label="过热层数">过热 0</span>
+        <button id="end-turn" class="end-turn-button" type="button"><strong>结束回合</strong><small>空格</small></button>
+      </div>
+    </footer>
+    <section id="build-palette" class="build-palette hidden" aria-label="分类建筑"></section>
+  </div>
+
+  <section id="main-menu" class="main-menu" role="dialog" aria-modal="true" aria-labelledby="menu-title">
+    <div class="menu-atmosphere" aria-hidden="true">
+      <span class="menu-cloud cloud-one"></span><span class="menu-cloud cloud-two"></span>
+      <span class="menu-grass grass-one"></span><span class="menu-grass grass-two"></span>
+    </div>
+    <div class="menu-layout">
+      <div class="menu-copy">
+        <div class="menu-eyebrow"><span></span>MICRO WORKSHOP · 0.8</div>
+        <h1 id="menu-title">微型<span>工坊</span></h1>
+        <div class="menu-actions">
+          <button id="menu-start" class="menu-primary" type="button"><span class="menu-play-icon">▶</span><span><strong id="menu-start-label">开始游戏</strong><small>进入厂区经营</small></span><b>↵</b></button>
+          <button id="menu-campaign" class="menu-campaign" type="button">单人战役 · 原三单模式</button>
+          <button id="menu-quit" class="menu-quit" type="button"><span class="menu-quit-icon">⏻</span><strong>退出游戏</strong></button>
+        </div>
+      </div>
+      <div class="menu-art" aria-hidden="true">
+        <div class="menu-art-sun"></div>
+        <svg class="menu-factory-scene" viewBox="0 0 660 500" role="img" aria-label="森林中的模块化工厂、电厂与仓库">
+          <defs>
+            <linearGradient id="menu-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dce5cd"/><stop offset="1" stop-color="#b8cda9"/></linearGradient>
+            <linearGradient id="menu-roof" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8dbca1"/><stop offset="1" stop-color="#4c866d"/></linearGradient>
+            <linearGradient id="menu-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff5d9"/><stop offset="1" stop-color="#e5d8b9"/></linearGradient>
+          </defs>
+          <ellipse cx="340" cy="407" rx="275" ry="70" fill="#657d60" opacity=".13"/>
+          <path d="M65 337 321 204l276 139-254 132Z" fill="url(#menu-ground)" stroke="#65785d" stroke-width="3" stroke-linejoin="round"/>
+          <path d="m65 337 278 138v18L65 355Z" fill="#91a986" stroke="#65785d" stroke-width="3" stroke-linejoin="round"/>
+          <path d="m343 475 254-132v18L343 493Z" fill="#789573" stroke="#65785d" stroke-width="3" stroke-linejoin="round"/>
+          <path d="m137 337 188-97 195 98-185 98Z" fill="none" stroke="#f4edcf" stroke-width="3" stroke-dasharray="9 9" opacity=".8"/>
+          <g class="menu-tree tree-one"><path d="m104 313 2-43" stroke="#6c5840" stroke-width="9" stroke-linecap="round"/><circle cx="105" cy="264" r="30" fill="#5f9270" stroke="#486c53" stroke-width="3"/><circle cx="86" cy="278" r="22" fill="#77a77b" stroke="#486c53" stroke-width="3"/><circle cx="124" cy="280" r="23" fill="#6c9d70" stroke="#486c53" stroke-width="3"/></g>
+          <g class="menu-tree tree-two"><path d="m544 320-2-49" stroke="#6c5840" stroke-width="9" stroke-linecap="round"/><path d="m542 236-34 55h68Z" fill="#537f60" stroke="#486c53" stroke-width="3" stroke-linejoin="round"/><path d="m542 259-40 57h80Z" fill="#6b986c" stroke="#486c53" stroke-width="3" stroke-linejoin="round"/></g>
+          <g class="menu-tree tree-three"><path d="m185 399 1-35" stroke="#6c5840" stroke-width="8" stroke-linecap="round"/><circle cx="186" cy="359" r="25" fill="#78a879" stroke="#486c53" stroke-width="3"/><circle cx="170" cy="370" r="18" fill="#65956d" stroke="#486c53" stroke-width="3"/></g>
+          <g class="menu-power">
+            <path d="m393 192 61-31 58 30-61 32Z" fill="#8ca7a0" stroke="#4e665c" stroke-width="3"/>
+            <path d="m393 192 58 31v105l-58-30Z" fill="#d9d9c6" stroke="#4e665c" stroke-width="3"/>
+            <path d="m451 223 61-32v105l-61 32Z" fill="#b7c3b5" stroke="#4e665c" stroke-width="3"/>
+            <path d="m411 180 1-91 27-13v91Z" fill="#b6b9a7" stroke="#4e665c" stroke-width="3"/>
+            <path d="m439 76 18 9v89l-18-7Z" fill="#8e998d" stroke="#4e665c" stroke-width="3"/>
+            <path d="m408 88 31-15 19 10-30 15Z" fill="#65786c" stroke="#4e665c" stroke-width="3"/>
+            <path d="M416 111h17M416 130h17M416 149h17" stroke="#858e7e" stroke-width="4"/>
+            <g class="menu-smoke smoke-a"><circle cx="426" cy="55" r="17" fill="#fffdf5" stroke="#87978a" stroke-width="2"/><circle cx="440" cy="35" r="22" fill="#fffdf5" stroke="#87978a" stroke-width="2"/><circle cx="459" cy="12" r="16" fill="#fffdf5" stroke="#87978a" stroke-width="2"/></g>
+            <rect x="469" y="238" width="22" height="31" rx="3" fill="#f2ce75" stroke="#657366" stroke-width="3"/>
+            <circle class="menu-light" cx="480" cy="291" r="5" fill="#ffe690"/>
+          </g>
+          <g class="menu-factory">
+            <path d="m185 237 104-54 100 52-104 55Z" fill="url(#menu-roof)" stroke="#405e4e" stroke-width="3" stroke-linejoin="round"/>
+            <path d="m185 237 100 53v97l-100-52Z" fill="url(#menu-wall)" stroke="#526454" stroke-width="3" stroke-linejoin="round"/>
+            <path d="m285 290 104-55v97l-104 55Z" fill="#cfc6aa" stroke="#526454" stroke-width="3" stroke-linejoin="round"/>
+            <path d="m204 226 30-16 99 52-30 16Z" fill="#c4dfcb" opacity=".75"/>
+            <path d="m242 206 29-15 99 52-29 15Z" fill="#c4dfcb" opacity=".75"/>
+            <path d="m211 276 25 13v31l-25-13ZM250 297 275 310v31l-25-13Z" fill="#8fb8ad" stroke="#5b7061" stroke-width="3"/>
+            <path d="m310 306 51-27v60l-51 27Z" fill="#788c7c" stroke="#526454" stroke-width="3"/>
+            <path d="m322 310 27-14v43l-27 14Z" fill="#ecd184"/>
+            <path d="M180 339 139 361l54 28 42-22Z" fill="#b7a77f" stroke="#65735e" stroke-width="3"/>
+            <path d="m139 361 54 28v17l-54-28Z" fill="#968663" stroke="#65735e" stroke-width="3"/>
+            <path d="m193 389 42-22v17l-42 22Z" fill="#7f765c" stroke="#65735e" stroke-width="3"/>
+            <g class="menu-crate"><path d="m151 347 20-10 21 11-20 11Z" fill="#d6ad70" stroke="#766348" stroke-width="2"/><path d="m151 347 21 12v20l-21-11Z" fill="#bd915b" stroke="#766348" stroke-width="2"/><path d="m172 359 20-11v20l-20 11Z" fill="#a77d4e" stroke="#766348" stroke-width="2"/></g>
+          </g>
+          <g class="menu-conveyor">
+            <path d="m275 409 112-58 64 33-112 59Z" fill="#65766a" stroke="#465c4e" stroke-width="3"/>
+            <path d="m286 407 101-52 50 26-101 53Z" fill="#89968a"/>
+            <path d="m296 402 46 24M318 390l46 24M340 379l46 24M362 367l46 24" stroke="#c8c8ad" stroke-width="4"/>
+            <g class="menu-moving-box"><path d="m337 389 18-9 18 9-18 10Z" fill="#e0bb78" stroke="#766348" stroke-width="2"/><path d="m337 389 18 10v17l-18-10Z" fill="#bd915b" stroke="#766348" stroke-width="2"/><path d="m355 399 18-10v17l-18 10Z" fill="#a77d4e" stroke="#766348" stroke-width="2"/></g>
+          </g>
+          <g class="menu-small-plant">
+            <path d="m454 337 52-27 47 25-52 27Z" fill="#83ad91" stroke="#4e6656" stroke-width="3"/>
+            <path d="m454 337 47 25v56l-47-24Z" fill="#eee3c5" stroke="#4e6656" stroke-width="3"/>
+            <path d="m501 362 52-27v56l-52 27Z" fill="#c6c2a8" stroke="#4e6656" stroke-width="3"/>
+            <path d="M470 359h15v23h-15Z" fill="#86aca2" stroke="#5b7061" stroke-width="2"/>
+            <circle class="menu-light light-two" cx="532" cy="365" r="4" fill="#ffe690"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div id="game-tooltip" class="game-tooltip hidden" role="tooltip"><strong></strong><span></span><small></small></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div id="deadline-modal" class="modal-backdrop hidden">
+    <section class="modal compact-modal" role="dialog" aria-modal="true" aria-labelledby="deadline-title">
+      <header><span class="section-kicker">DEADLINE APPROACHING</span><h2 id="deadline-title">订单即将到期</h2></header>
+      <div class="modal-body"><p id="deadline-text"></p><p class="modal-note">到期时会先完成本回合生产，再自动按全部需求交付；任一项不足则订单失败。</p>
+        <div class="modal-actions"><button class="secondary-button" id="deadline-close" type="button">继续经营</button><button class="primary-button" id="deadline-deliver" type="button">立即交付</button></div>
+      </div>
+    </section>
+  </div>
+
+  <div id="order-success" class="order-success hidden" role="dialog" aria-modal="true" aria-labelledby="success-title">
+    <span class="success-kicker">ORDER DELIVERED</span><h2 id="success-title">订单完成！</h2>
+    <div class="success-reward"><strong id="success-gold">+350 金</strong><span id="success-score">+150 分</span></div>
+    <div id="success-next" class="success-next"></div>
+    <button id="success-continue" class="primary-button" type="button">继续经营</button>
+  </div>
+
+  <div id="help-modal" class="modal-backdrop hidden">
+    <section class="modal wide-modal" role="dialog" aria-modal="true" aria-labelledby="help-title">
+      <header class="modal-header"><div><span class="section-kicker">FACTORY MANUAL</span><h2 id="help-title">工业集群手册</h2></div><button class="modal-close" data-close="help-modal" type="button" aria-label="关闭">×</button></header>
+      <div class="modal-body help-grid">
+        <article class="campaign-help-only"><h3>多品类订单</h3><p>三单依次需要 <b>40 板材＋30 家具</b>、<b>30 机械＋20 电子设备</b>、<b>50 家具＋40 机械＋30 电子设备</b>，期限 <b>18 / 20 / 20 回合</b>。必须备齐订单中的每一项才能交付；部分满足不会扣除任何库存。提前交单后，本回合仍可经营，下一单在结束当前回合后开始。</p></article>
+        <article><h3>自由购地与森林</h3><p class="campaign-help-only">不再需要完成订单来解锁土地。只要森林与现有厂区六邻接且金币足够，就可以购买；第 3/4/5 圈价格为 <b>120 / 240 / 360 金</b>。森林只是未开发土地的外观，不提供木材，也没有额外产量加成。</p><p class="arena-help-only hidden">八家辖区拼接成同一张六边形大陆。购买与自有土地六邻接的森林，地价按距出生辖区的远近为 <b>120 / 240 / 360 金</b>；不能购买其他玩家的土地。按住地图拖动、滚轮缩放，可查看所有人的建筑。</p></article>
+        <article><h3>生产网络</h3><p>四种原料经合金、板材、芯片，进一步制造机械、家具和电子设备。生产按<b>原料 → 加工 → 制造</b>结算；每座厂独立检查输入，缺任一种就跳过且不扣另一种。铜和芯片等共享资源按建筑顺序分配。没有相邻供应商也能使用全局库存。</p></article>
+        <article><h3>集群布局</h3><p>仅已竣工、启用且污染低于 5 层的生产建筑参与：每座相邻同类厂 <b>+5%</b>，最多 3 座；每条相邻直接供需关系 <b>+15%</b>，最多 2 条；满足完整配套再 <b>+25%</b>。总加成最多 <b>+70%</b>，最终效率上限 200%。选中厂房可查看逐项明细与缺少的配套。</p></article>
+        <article><h3>电力、工期与加急</h3><p class="campaign-help-only">建筑免费，施工时占用电力。电厂施工占 <b>3 电、8 回合</b>，竣工后上限 +3；回收站施工占 <b>2 电、5 回合</b>。其他工程占 1 电。暂停返还施工电力，恢复需重新检查容量；加急费为 <b>30 金 × 剩余回合</b>。</p><p class="arena-help-only hidden">建筑开工即支付造价，取消工程退实际成本的 70%，拆除不退款。施工占用电力；电厂竣工后电力上限 +3，回收站会自动清理附近污染。资金、电力、资源和订单均由八人独立结算。</p></article>
+        <article><h3>污染与清理</h3><p class="campaign-help-only">加工和制造建筑每实际产出 100 件产品增加 1 层污染；每层效率 -20%，5 层停机。金币清污费用为 <b>10 × 当前层数</b>。回收站在生产后为距离 3 内每座目标最多清 1 层，多座不叠加。总污染达到 20 层立即失败。</p><p class="arena-help-only hidden">每实际产出 100 件增加 1 层污染，每层效率 -20%，5 层停机。总污染任一时刻达到 <b>20 层</b>即锁定当回合事故：禁止交付，结算时清 10 层并罚 200 金；随后清污、拆除或回收都不能撤销当回合处罚，但不会直接淘汰。</p></article>
+        <article><h3>过热与回合结算</h3><p>过载使实际产出 ×2、投料不变，随后过热 +1；每层过热使效率 -10%，不过载的回合结束后降低 1 层。截止回合先生产、清污并推进工程，再自动交单。提前交付不会缩短下一单时限。</p></article>
+        <article><h3>操作与视角</h3><p>底部切换五类建筑；点选地块可购买、查看详情、开关厂房或拆除。普通视野不会常驻显示格线，悬停、选中或放置建筑时才显示。支持 Tab / Enter 操作地块、Esc 取消、空格结束回合。“动”按钮可减少动画；第三单后可继续沙盒。</p></article>
+      </div>
+    </section>
+  </div>
+
+  <div id="records-modal" class="modal-backdrop hidden">
+    <section class="modal wide-modal" role="dialog" aria-modal="true" aria-labelledby="records-title">
+      <header class="modal-header"><div><span class="section-kicker">PLAYTEST RECORDS</span><h2 id="records-title">试玩记录</h2></div><button class="modal-close" data-close="records-modal" type="button" aria-label="关闭">×</button></header>
+      <div class="modal-body">
+        <div class="test-controls"><label for="player-id">玩家</label><input id="player-id" maxlength="16" value="P1"><span>结束自动保存，不保存对局；旧记录保留。</span><div><button id="export-csv" class="secondary-button" type="button">导出 CSV</button><button id="clear-records" class="secondary-button danger-text" type="button">清空</button></div></div>
+        <div id="test-summary" class="test-summary"></div>
+        <div class="table-wrap"><table><thead><tr><th>玩家</th><th>结果</th><th>订单</th><th>旧绿单</th><th>过载</th><th>原因</th><th>回合</th><th>得分</th><th>污染峰值</th><th>完成回合</th><th>观察</th><th>时间</th></tr></thead><tbody id="records-body"></tbody></table></div>
+        <label class="observation-field" for="playtest-observation">试玩观察<textarea id="playtest-observation" rows="2" maxlength="500" placeholder="可记录布局、节奏、订单或看不懂的地方"></textarea></label>
+      </div>
+    </section>
+  </div>
+
+  <div id="result-modal" class="modal-backdrop hidden">
+    <section class="modal result-modal" role="dialog" aria-modal="true" aria-labelledby="result-title">
+      <header class="modal-header"><div><span class="section-kicker" id="result-kicker">RUN COMPLETE</span><h2 id="result-title">对局结束</h2></div></header>
+      <div class="modal-body"><p id="result-reason" class="result-reason"></p><div class="result-score"><small>得分</small><strong id="result-score">0</strong></div><div id="result-stats" class="result-stats"></div><div id="result-production" class="result-production"></div><div id="record-saved-note" class="record-saved-note"></div>
+        <div class="result-actions"><button id="view-records-from-result" class="secondary-button" type="button">查看记录</button><button id="restart-from-result" class="secondary-button" type="button">再来一局</button><button id="continue-sandbox" class="primary-button hidden" type="button">继续经营</button></div>
+      </div>
+    </section>
+  </div>
+
+  <div id="arena-rank-modal" class="modal-backdrop hidden">
+    <section class="modal wide-modal arena-rank-modal" role="dialog" aria-modal="true" aria-labelledby="arena-rank-title">
+      <header class="modal-header"><div><span class="section-kicker">LIVE STANDINGS</span><h2 id="arena-rank-title">八人排行榜</h2></div><button id="arena-rank-close" class="modal-close" type="button" aria-label="关闭">×</button></header>
+      <div class="modal-body">
+        <div class="arena-rank-summary"><span id="arena-rank-round"></span><b id="arena-rank-elim"></b><small>按累计订单分排名；同分依次比较订单数、资金、资产。点击选手可定位其辖区。</small></div>
+        <div id="arena-ranks" class="arena-rank-table"></div>
+      </div>
+    </section>
+  </div>
+
+  <div id="arena-readonly-banner" class="arena-readonly-banner hidden"><span id="arena-readonly-text"></span><button id="arena-return-self" type="button">返回我的厂区</button></div>
+  <div id="arena-map-toast" class="arena-map-toast hidden" role="status" aria-live="polite"></div>
+
+<div id="arena-modal-backdrop" class="arena-modal-backdrop hidden">
+  <section id="arena-auction-modal" class="arena-modal hidden" role="dialog" aria-modal="true" aria-labelledby="arena-auction-title">
+    <div class="arena-modal-kicker">地产拍卖</div><h2 id="arena-auction-title">淘汰者厂区竞价</h2>
+    <p id="arena-auction-desc"></p>
+    <div class="arena-auction-price"><span>当前价</span><b id="arena-auction-price">0</b><small id="arena-auction-leader">等待首位出价</small></div>
+    <div id="arena-auction-log" class="arena-auction-log"></div>
+    <div class="arena-auction-actions">
+      <button id="arena-bid" class="arena-primary-btn" type="button">加价</button>
+      <button id="arena-pass" class="arena-secondary-btn" type="button">放弃竞拍</button>
+      <button id="arena-auction-continue" class="arena-primary-btn hidden" type="button">继续经营</button>
+    </div>
+  </section>
+  <section id="arena-result-modal" class="arena-modal hidden" role="dialog" aria-modal="true" aria-labelledby="arena-result-title">
+    <div class="arena-modal-kicker" id="arena-result-kicker">本局结束</div><h2 id="arena-result-title">第 1 名</h2>
+    <p id="arena-result-desc"></p><div id="arena-result-stats" class="arena-result-stats"></div>
+    <div class="arena-auction-actions"><button id="arena-result-restart" class="arena-primary-btn" type="button">再来一局</button><button id="arena-result-menu" class="arena-secondary-btn" type="button">返回主菜单</button></div>
+  </section>
+  <section id="arena-help-modal" class="arena-modal hidden" role="dialog" aria-modal="true" aria-labelledby="arena-help-title">
+    <div class="arena-modal-kicker">经营手册</div><h2 id="arena-help-title">八人竞技怎么玩</h2>
+    <div class="arena-help-body">
+      <p><b>目标：</b>你与 7 位本地 AI 在 8 人同图经营，按累计订单分排名；第 12 回合首次淘汰末位，之后每 8 回合淘汰一人，直到仅剩 1 人。</p>
+      <p><b>订单：</b>没有期限，每人每回合最多交付一单，交付后立刻接下一单；结束回合时也会自动交付已备齐的订单。第 n 单固定 300n 分、280+120(n−1) 金。落后者会优先抽到现有产线能完成的订单。</p>
+      <p><b>扩张：</b>先买与自己厂区直接邻接的无主森林，可沿边界自然扩张；不能购买其他玩家的地产，也不能跳过森林进入不相邻的辖区。竞得被淘汰者的地产后，可继续经营其土地。</p>
+      <p><b>竞拍：</b>淘汰者的已购土地和建筑打包拍卖，底价为累计购地与建筑投入的 50%。接壤者优先；无人接壤时全员可拍。</p>
+      <p><b>经营：</b>建筑开工即扣款并占用施工电力；注意原料、电力、污染和集群加成。过载可让当回合产出翻倍，但会增加过热。污染总量达到 20 层会罚款并禁止当回合交付。</p>
+    </div>
+    <div class="arena-auction-actions"><button id="arena-help-close" class="arena-primary-btn" type="button">明白了</button></div>
+  </section>
+
+  <section id="arena-records-modal" class="arena-modal arena-records-modal hidden" role="dialog" aria-modal="true" aria-labelledby="arena-records-title">
+    <div class="arena-modal-kicker">本地战绩</div><h2 id="arena-records-title">对局记录</h2>
+    <div id="arena-records-list" class="arena-records-list"></div>
+    <div class="arena-auction-actions">
+      <button id="arena-records-export" class="arena-primary-btn" type="button">导出 CSV</button>
+      <button id="arena-records-close" class="arena-secondary-btn" type="button">关闭</button>
+    </div>
+  </section>
+</div>
+
+  <script src="audio.js?v=23"></script>
+  <script src="game.js?v=23"></script>
+  <script src="arena.js?v=23"></script>
+  <script src="app.js?v=23"></script>
+  <script src="arena-app.js?v=23"></script>
+</body>
+</html>

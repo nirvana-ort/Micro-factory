@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="合金">
+<defs>
+  <linearGradient id="alloy-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8e9"/><stop offset="1" stop-color="#d9ceb8"/></linearGradient>
+  <linearGradient id="alloy-metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f0e4"/><stop offset=".55" stop-color="#b5beb6"/><stop offset="1" stop-color="#778780"/></linearGradient>
+  <linearGradient id="alloy-copper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2bd83"/><stop offset=".55" stop-color="#c87b4d"/><stop offset="1" stop-color="#925538"/></linearGradient>
+  <linearGradient id="alloy-glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9f6f2"/><stop offset="1" stop-color="#72c5d3"/></linearGradient>
+</defs>
+<ellipse cx="32" cy="54" rx="21" ry="5.5" fill="#554b3e" opacity=".17"/>
+<g stroke="#49443c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(32 35)"><g transform="translate(-12 5) scale(0.78)">
+  <polygon points="-17,0 0,-8 18,0 0,9" fill="#d9a580" stroke-width="2.2" />
+  <polygon points="-17,0 0,9 0,16 -17,7" fill="#bc7a4d" stroke-width="2.2" />
+  <polygon points="0,9 18,0 18,7 0,16" fill="#a76f48" stroke-width="2.2" />
+  <path d="M-10 0L0-4L10 0" fill="none" stroke="#fff0c7" stroke-width="1.5" opacity=".7"/>
+  </g><g transform="translate(12 5) scale(0.78)">
+  <polygon points="-17,0 0,-8 18,0 0,9" fill="#dfac84" stroke-width="2.2" />
+  <polygon points="-17,0 0,9 0,16 -17,7" fill="#c48352" stroke-width="2.2" />
+  <polygon points="0,9 18,0 18,7 0,16" fill="#ae764c" stroke-width="2.2" />
+  <path d="M-10 0L0-4L10 0" fill="none" stroke="#fff0c7" stroke-width="1.5" opacity=".7"/>
+  </g><g transform="translate(0 -8) scale(0.78)">
+  <polygon points="-17,0 0,-8 18,0 0,9" fill="#d19d7d" stroke-width="2.2" />
+  <polygon points="-17,0 0,9 0,16 -17,7" fill="#b26f48" stroke-width="2.2" />
+  <polygon points="0,9 18,0 18,7 0,16" fill="#9e6544" stroke-width="2.2" />
+  <path d="M-10 0L0-4L10 0" fill="none" stroke="#fff0c7" stroke-width="1.5" opacity=".7"/>
+  </g></g>
+</g>
+</svg>

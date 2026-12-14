@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="180" viewBox="0 0 256 180" role="img" aria-label="已清理地块">
+<defs>
+  <linearGradient id="cleared-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfd6ba"/><stop offset="1" stop-color="#b8c5a0"/></linearGradient>
+  <linearGradient id="cleared-left" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ab9f87"/><stop offset="1" stop-color="#958b76"/></linearGradient>
+  <linearGradient id="cleared-right" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9f937d"/><stop offset="1" stop-color="#8a816e"/></linearGradient>
+  <linearGradient id="cleared-metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f0e4"/><stop offset=".52" stop-color="#b5beb6"/><stop offset="1" stop-color="#778780"/></linearGradient>
+  <linearGradient id="cleared-glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d0e7e0"/><stop offset="1" stop-color="#a9d8d2"/></linearGradient>
+  <linearGradient id="cleared-fire" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe8a1"/><stop offset=".55" stop-color="#f5a34f"/><stop offset="1" stop-color="#d86143"/></linearGradient>
+  <filter id="cleared-shadow" x="-35%" y="-50%" width="170%" height="210%"><feGaussianBlur stdDeviation="5"/></filter>
+  <pattern id="cleared-grain" width="19" height="19" patternUnits="userSpaceOnUse">
+    <path d="M2 5l5-2M11 14l4-1M15 4l2 2M5 16l3 1" fill="none" stroke="#49443c" stroke-width=".8" opacity=".25"/>
+    <circle cx="9" cy="9" r=".7" fill="#49443c" stroke="none" opacity=".22"/>
+  </pattern>
+  
+</defs>
+<defs><clipPath id="cleared-terrain-clip"><path d="M24 103 Q27 96 37 92 L116 51 Q128 45 140 51 L224 95 Q237 102 226 109 L139 158 Q128 164 117 158 L31 113 Q19 109 24 103Z"/></clipPath></defs>
+  <ellipse cx="128" cy="146" rx="96" ry="22" fill="#554b3e" opacity=".15" filter="url(#cleared-shadow)" stroke="none"/>
+  <g stroke="#49443c" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M25 106 L118 155 L118 166 L29 119 Q20 114 25 106Z" fill="#a9ad8c"/>
+  <path d="M118 155 L228 103 L227 114 L138 165 Q128 171 118 166Z" fill="#8f9878"/>
+  <path d="M24 103 Q27 96 37 92 L116 51 Q128 45 140 51 L224 95 Q237 102 226 109 L139 158 Q128 164 117 158 L31 113 Q19 109 24 103Z" fill="#e7dece"/>
+  <g clip-path="url(#cleared-terrain-clip)" stroke="none" opacity=".23"><rect x="19" y="45" width="220" height="122" fill="url(#cleared-grain)"/></g>
+  <path d="M48 105l26-14M174 143l27-15M142 66l20 10" fill="none" stroke="#b4c194" stroke-width="2.2"/><path d="M58 107 L128 70 L203 108 L129 149Z" fill="#eee5d5" stroke="none" opacity=".32"/>
+    <path d="M83 125l17 9M170 128l18-10M120 91l14-7" fill="none" stroke="#c0b29c" stroke-width="2.2"/><g transform="translate(91 125) scale(.7)"><line x1="0" y1="0" x2="0" y2="-12" stroke="#49443c" stroke-width="9" /><line x1="0" y1="0" x2="0" y2="-12" stroke="#8c6b47" stroke-width="5" /><line x1="-1" y1="-1" x2="-1" y2="-13" stroke="#ac9376" stroke-width="1.5" opacity=".65"/><ellipse cx="0" cy="-13" rx="9" ry="4" fill="#d2b17d" stroke="#49443c" stroke-width="2"/></g><g transform="translate(172 119) scale(.6)"><line x1="0" y1="0" x2="0" y2="-12" stroke="#49443c" stroke-width="9" /><line x1="0" y1="0" x2="0" y2="-12" stroke="#8c6b47" stroke-width="5" /><line x1="-1" y1="-1" x2="-1" y2="-13" stroke="#ac9376" stroke-width="1.5" opacity=".65"/><ellipse cx="0" cy="-13" rx="9" ry="4" fill="#d2b17d" stroke="#49443c" stroke-width="2"/></g><path d="M137 137 L139.7 132.68 L144.08 131 L147.92 134.48 L149 138.32 L144.68 140.72 L139.52 139.88Z" fill="#aaa08c" stroke="#49443c" stroke-width="2.4" stroke-linejoin="round" />
+  <path d="M140.48 134.96l2.52 -1.5M144.32 138.5l2.0999999999999996 -1.2000000000000002" fill="none" stroke="#cec6b6" stroke-width="2" opacity=".65"/></g>
+</svg>

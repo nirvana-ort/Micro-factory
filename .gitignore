@@ -1,0 +1,38 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+build/
+out/
+
+# logs and local diagnostics
+*.log
+logs/
+playtest-records*.csv
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# TRAE working files and temporary sharing packages
+.trae/
+.trae-html-share-packages/
+
+# local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# generated previews / temporary files
+~$*
+*.tmp
+*.bak
+
+# previous portfolio-only analysis draft
+/微型工坊-系统拆解文档-v0.8.docx

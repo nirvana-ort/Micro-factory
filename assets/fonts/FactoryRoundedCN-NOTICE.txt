@@ -1,0 +1,37 @@
+Factory Rounded CN Subset — asset notice
+========================================
+
+Derived from Resource Han Rounded CN VF 1.910.
+Original project: https://github.com/CyanoHao/Resource-Han-Rounded
+Original font copyright:
+Copyright © 2018—2022 Cyano Hao.
+Portions © 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+
+License: SIL Open Font License 1.1.
+See ResourceHanRounded-OFL.txt for the complete license.
+
+Modifications for Mini Factory 0.6.0:
+- Downloaded RHR-CFF2-CN-1.910.7z from the official GitHub release v1.910.
+- Subset the original ResourceHanRoundedCN-VF.otf to GB2312, ASCII,
+  general punctuation, arrows, geometric shapes, CJK punctuation/full-width forms,
+  and characters used by the game source at packaging time.
+- Preserved the OpenType layout tables and the variable axes:
+  wght 200–900; ROND 0–100 (default 100).
+- Converted CFF2 OpenType to WOFF2.
+- Renamed this derivative's primary family to Factory Rounded CN Subset
+  to avoid presenting the modified subset as the original font.
+- Original copyright, license and OFL metadata records were preserved.
+No glyph designs were redrawn.
+
+Suggested CSS integration (not applied by the art task):
+
+@font-face {
+  font-family: "Factory Rounded CN Subset";
+  src: url("assets/fonts/FactoryRoundedCN-VF.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+Use font-weight: 900 for heavy headings and 400–500 for body text.
+The existing Ma Shan Zheng font and its separate OFL.txt were not modified.

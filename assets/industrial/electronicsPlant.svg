@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-label="电子厂">
+<defs>
+  <linearGradient id="electronicsPlant-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c3bde2"/><stop offset="1" stop-color="#a7a0dc"/></linearGradient>
+  <linearGradient id="electronicsPlant-left" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a8fa9"/><stop offset="1" stop-color="#787d93"/></linearGradient>
+  <linearGradient id="electronicsPlant-right" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7f849d"/><stop offset="1" stop-color="#717588"/></linearGradient>
+  <linearGradient id="electronicsPlant-metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f0e4"/><stop offset=".52" stop-color="#b5beb6"/><stop offset="1" stop-color="#778780"/></linearGradient>
+  <linearGradient id="electronicsPlant-glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bbe5e3"/><stop offset="1" stop-color="#83d4d9"/></linearGradient>
+  <linearGradient id="electronicsPlant-fire" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe8a1"/><stop offset=".55" stop-color="#f5a34f"/><stop offset="1" stop-color="#d86143"/></linearGradient>
+  <filter id="electronicsPlant-shadow" x="-35%" y="-50%" width="170%" height="210%"><feGaussianBlur stdDeviation="5"/></filter>
+  <pattern id="electronicsPlant-grain" width="19" height="19" patternUnits="userSpaceOnUse">
+    <path d="M2 5l5-2M11 14l4-1M15 4l2 2M5 16l3 1" fill="none" stroke="#49443c" stroke-width=".8" opacity=".25"/>
+    <circle cx="9" cy="9" r=".7" fill="#49443c" stroke="none" opacity=".22"/>
+  </pattern>
+  <clipPath id="electronicsPlant-plot-clip"><path d="M47 204 Q50 199 58 195 L151 145 Q160 140 170 145 L265 196 Q276 202 268 208 L169 267 Q160 272 151 267 L51 213 Q43 209 47 204Z"/></clipPath>
+</defs>
+<ellipse cx="160" cy="253" rx="94" ry="23" fill="#554b3e" opacity=".18" filter="url(#electronicsPlant-shadow)" stroke="none"/>
+<g stroke="#49443c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M47 207 L151 263 L151 275 L50 220 Q43 216 47 207Z" fill="#c2b49e"/>
+  <path d="M151 263 L270 204 L269 216 L169 274 Q159 280 151 275Z" fill="#a99b86"/>
+  <path d="M47 204 Q50 199 58 195 L151 145 Q160 140 170 145 L265 196 Q276 202 268 208 L169 267 Q160 272 151 267 L51 213 Q43 209 47 204Z" fill="#e9dfcd"/>
+  <g clip-path="url(#electronicsPlant-plot-clip)" stroke="none" opacity=".24"><rect x="42" y="140" width="236" height="137" fill="url(#electronicsPlant-grain)"/></g>
+  <path d="M70 222l19 10M231 222l18-10M143 256l13 7M181 254l15-8" fill="none" stroke="#aa9c86" stroke-width="2.1" opacity=".75"/>
+  <path d="M55 211 Q102 235 151 262" fill="none" stroke="#f6efdf" stroke-width="2" opacity=".55"/>
+<g><polygon points="83,158 158,194.5 158,238.5 83,202" fill="url(#electronicsPlant-left)" stroke-width="3.1" />
+  <polygon points="158,194.5 233,158 233,202 158,238.5" fill="url(#electronicsPlant-right)" stroke-width="3.1" />
+  <polygon points="158,121.5 233,158 158,194.5 83,158" fill="url(#electronicsPlant-top)" stroke-width="3.1" />
+  <polygon points="158,121.5 233,158 158,194.5 83,158" fill="url(#electronicsPlant-grain)" stroke-width="0" opacity=".28" stroke="none"/></g><g><polygon points="75,152 158,194.5 158,202.5 75,160" fill="#787d93" stroke-width="3.1" />
+  <polygon points="158,194.5 241,152 241,160 158,202.5" fill="#717588" stroke-width="3.1" />
+  <polygon points="158,109.5 241,152 158,194.5 75,152" fill="url(#electronicsPlant-top)" stroke-width="3.3" />
+  <polygon points="158,109.5 241,152 158,194.5 75,152" fill="url(#electronicsPlant-grain)" stroke-width="0" opacity=".3" stroke="none"/>
+  <path d="M101.6 152 L158 124 L214.4 152 M101.6 152 L158 180.1 L214.4 152" fill="none" stroke="#9992c7" stroke-width="2" opacity=".5"/></g><polygon points="95,174.4 110,181.7 110,196.2 95,188.9" fill="url(#electronicsPlant-glass)" stroke-width="2.3" />
+  <line x1="102.5" y1="178.1" x2="102.5" y2="192.6" stroke="#49443c" stroke-width="1.7" /><line x1="95" y1="181.7" x2="110" y2="189" stroke="#49443c" stroke-width="1.7" />
+  <polygon points="96.9,176.9 108.1,182.3 108.1,185.2 96.9,179.7" fill="none" stroke-width="1.2" stroke="#c7e9e6" opacity=".8"/><polygon points="119,186.1 134,193.4 134,207.9 119,200.6" fill="url(#electronicsPlant-glass)" stroke-width="2.3" />
+  <line x1="126.5" y1="189.7" x2="126.5" y2="204.3" stroke="#49443c" stroke-width="1.7" /><line x1="119" y1="193.3" x2="134" y2="200.6" stroke="#49443c" stroke-width="1.7" />
+  <polygon points="120.9,188.5 132.1,194 132.1,196.9 120.9,191.4" fill="none" stroke-width="1.2" stroke="#c7e9e6" opacity=".8"/><polygon points="197.8,185.7 215,177.3 215,191.8 197.8,200.2" fill="url(#electronicsPlant-glass)" stroke-width="2.3" />
+  <line x1="206.4" y1="181.5" x2="206.4" y2="196" stroke="#49443c" stroke-width="1.7" /><line x1="197.8" y1="193" x2="215" y2="184.6" stroke="#49443c" stroke-width="1.7" />
+  <polygon points="199.6,186.3 213.1,179.8 213.1,182.6 199.6,189.2" fill="none" stroke-width="1.2" stroke="#c7e9e6" opacity=".8"/><polygon points="165.5,204 182,196 182,225.9 165.5,234" fill="#696c7d" stroke-width="2.5" /><circle cx="179.4" cy="213.1" r="1.8" fill="#f1d58a" stroke-width="0" /><polygon points="87.5,195 153.5,227.1 153.5,230.2 87.5,198" fill="#5c5b82" stroke-width="1.7" opacity=".8"/><polygon points="185.8,215.3 227.8,194.9 227.8,198 185.8,218.4" fill="#5c5b82" stroke-width="1.7" opacity=".8"/><path d="M101 207.64000000000001l13 6M188 200.17999999999998l14-7" fill="none" stroke="#a4a7b9" stroke-width="2" opacity=".55"/><g clip-path="url(#electronicsPlant-plot-clip)" fill="none" stroke="#776da6" stroke-width="2.2" opacity=".8">
+    <path d="M98 151l21-11 17 9 18-10M166 146l19 10 21-11M139 169l18-9 17 9 20-10"/>
+    <circle cx="119" cy="140" r="3" fill="#776da6"/><circle cx="204" cy="145" r="3" fill="#776da6"/></g><g transform="translate(196 143) scale(0.72)"><g><polygon points="-16,0 0,9 0,20 -16,11" fill="url(#electronicsPlant-left)" stroke-width="2.4" />
+  <polygon points="0,9 16,0 16,11 0,20" fill="url(#electronicsPlant-right)" stroke-width="2.4" />
+  <polygon points="0,-9 16,0 0,9 -16,0" fill="url(#electronicsPlant-top)" stroke-width="2.4" />
+  <polygon points="0,-9 16,0 0,9 -16,0" fill="url(#electronicsPlant-grain)" stroke-width="0" opacity=".28" stroke="none"/></g>
+  <polygon points="0,-8 10.5,-3 0,2 -10.5,-3" fill="#65766f" stroke-width="2" />
+  <line x1="-6" y1="-3" x2="6" y2="3" stroke="#b9c8bd" stroke-width="1.7" /><line x1="-1" y1="-6" x2="11" y2="0" stroke="#b9c8bd" stroke-width="1.7" /></g><path d="M221 166 L221 105 M221 116l-17-9M221 126l17-9" fill="none" stroke="#49443c" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="221" cy="102" r="5" fill="#efcf72" stroke="#49443c" stroke-width="2"/>
+    <path d="M207 96q14-15 28 0M201 89q20-22 40 0" fill="none" stroke="#7d78a5" stroke-width="2.3" opacity=".7"/><path d="M91 207l31-16 27 14v29l-27 15-31-16Z" fill="#626777" stroke="#49443c" stroke-width="2.6"/>
+    <path d="M98 207l24-12 20 10v20l-20 11-24-12Z" fill="url(#electronicsPlant-glass)" stroke="#49443c" stroke-width="2"/>
+    <path d="M106 211l12-6 11 6-12 6ZM106 217l12 6 11-6" fill="none" stroke="#416f7b" stroke-width="1.8"/>
+    <path d="M119 234v12M105 247l29-15" stroke="#49443c" stroke-width="4"/><g transform="translate(207 237) scale(0.75) translate(0 -20)"><g><polygon points="-17,0 0,10 0,32 -17,22" fill="#928ca3" stroke-width="2.5" />
+  <polygon points="0,10 17,0 17,22 0,32" fill="#868198" stroke-width="2.5" />
+  <polygon points="0,-10 17,0 0,10 -17,0" fill="#8d87a0" stroke-width="2.5" />
+  </g>
+  <path d="M-12 3L0 9V28M12 3L0 9M-12 15L0 21L12 15" fill="none" stroke="#76583b" stroke-width="2"/></g></g>
+</svg>

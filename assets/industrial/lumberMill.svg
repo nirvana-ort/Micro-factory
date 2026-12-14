@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-label="伐木场">
+<defs>
+  <linearGradient id="lumberMill-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#aec297"/><stop offset="1" stop-color="#88a86d"/></linearGradient>
+  <linearGradient id="lumberMill-left" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9e7951"/><stop offset="1" stop-color="#8a6a45"/></linearGradient>
+  <linearGradient id="lumberMill-right" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#936f48"/><stop offset="1" stop-color="#816342"/></linearGradient>
+  <linearGradient id="lumberMill-metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f0e4"/><stop offset=".52" stop-color="#b5beb6"/><stop offset="1" stop-color="#778780"/></linearGradient>
+  <linearGradient id="lumberMill-glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e1e8cf"/><stop offset="1" stop-color="#c8d9b4"/></linearGradient>
+  <linearGradient id="lumberMill-fire" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe8a1"/><stop offset=".55" stop-color="#f5a34f"/><stop offset="1" stop-color="#d86143"/></linearGradient>
+  <filter id="lumberMill-shadow" x="-35%" y="-50%" width="170%" height="210%"><feGaussianBlur stdDeviation="5"/></filter>
+  <pattern id="lumberMill-grain" width="19" height="19" patternUnits="userSpaceOnUse">
+    <path d="M2 5l5-2M11 14l4-1M15 4l2 2M5 16l3 1" fill="none" stroke="#49443c" stroke-width=".8" opacity=".25"/>
+    <circle cx="9" cy="9" r=".7" fill="#49443c" stroke="none" opacity=".22"/>
+  </pattern>
+  <clipPath id="lumberMill-plot-clip"><path d="M47 204 Q50 199 58 195 L151 145 Q160 140 170 145 L265 196 Q276 202 268 208 L169 267 Q160 272 151 267 L51 213 Q43 209 47 204Z"/></clipPath>
+</defs>
+<ellipse cx="160" cy="253" rx="94" ry="23" fill="#554b3e" opacity=".18" filter="url(#lumberMill-shadow)" stroke="none"/>
+<g stroke="#49443c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M47 207 L151 263 L151 275 L50 220 Q43 216 47 207Z" fill="#c2b49e"/>
+  <path d="M151 263 L270 204 L269 216 L169 274 Q159 280 151 275Z" fill="#a99b86"/>
+  <path d="M47 204 Q50 199 58 195 L151 145 Q160 140 170 145 L265 196 Q276 202 268 208 L169 267 Q160 272 151 267 L51 213 Q43 209 47 204Z" fill="#e9dfcd"/>
+  <g clip-path="url(#lumberMill-plot-clip)" stroke="none" opacity=".24"><rect x="42" y="140" width="236" height="137" fill="url(#lumberMill-grain)"/></g>
+  <path d="M70 222l19 10M231 222l18-10M143 256l13 7M181 254l15-8" fill="none" stroke="#aa9c86" stroke-width="2.1" opacity=".75"/>
+  <path d="M55 211 Q102 235 151 262" fill="none" stroke="#f6efdf" stroke-width="2" opacity=".55"/>
+<g><polygon points="85.5,159 155,192 155,228 85.5,195" fill="url(#lumberMill-left)" stroke-width="3.1" />
+  <polygon points="155,192 224.5,159 224.5,195 155,228" fill="url(#lumberMill-right)" stroke-width="3.1" />
+  <polygon points="155,126 224.5,159 155,192 85.5,159" fill="url(#lumberMill-top)" stroke-width="3.1" />
+  <polygon points="155,126 224.5,159 155,192 85.5,159" fill="url(#lumberMill-grain)" stroke-width="0" opacity=".28" stroke="none"/></g><path d="M91 178 L154 210 L154 237 L91 204Z" fill="#5d5141" stroke="#49443c" stroke-width="2.6"/>
+    <path d="M103 184 L145 206 L145 226 L103 204Z" fill="#3f463d" stroke="#49443c" stroke-width="2"/><g><polygon points="73,148 155,189 155,198 73,157" fill="#8a6a45" stroke-width="3.1" />
+  <polygon points="155,189 237,148 237,157 155,198" fill="#816342" stroke-width="3.1" />
+  <polygon points="155,107 237,148 155,189 73,148" fill="url(#lumberMill-top)" stroke-width="3.3" />
+  <polygon points="155,107 237,148 155,189 73,148" fill="url(#lumberMill-grain)" stroke-width="0" opacity=".3" stroke="none"/>
+  <path d="M99.2 148 L155 120.9 L210.8 148 M99.2 148 L155 175.1 L210.8 148" fill="none" stroke="#7d9965" stroke-width="2" opacity=".5"/></g><line x1="88" y1="166" x2="88" y2="213" stroke="#49443c" stroke-width="11" /><line x1="88" y1="166" x2="88" y2="213" stroke="#8a653f" stroke-width="7" /><line x1="87" y1="165" x2="87" y2="212" stroke="#ab8f71" stroke-width="1.54" opacity=".65"/><line x1="154" y1="201" x2="154" y2="246" stroke="#49443c" stroke-width="11" /><line x1="154" y1="201" x2="154" y2="246" stroke="#765638" stroke-width="7" /><line x1="153" y1="200" x2="153" y2="245" stroke="#9c846c" stroke-width="1.54" opacity=".65"/><line x1="224" y1="165" x2="224" y2="211" stroke="#49443c" stroke-width="11" /><line x1="224" y1="165" x2="224" y2="211" stroke="#765638" stroke-width="7" /><line x1="223" y1="164" x2="223" y2="210" stroke="#9c846c" stroke-width="1.54" opacity=".65"/><g><g transform="translate(182 231) rotate(-27) scale(0.86)">
+  <path d="M0 -8 L57 -8 Q64 0 57 8 L0 8 Q-7 0 0 -8Z" fill="#a77a4c" stroke="#49443c" stroke-width="2.5"/>
+  <path d="M9 -4 L49 -4" stroke="#c3a380" stroke-width="2" opacity=".65"/>
+  <ellipse cx="0" cy="0" rx="6" ry="8" fill="#d9b783" stroke="#49443c" stroke-width="2.4"/>
+  <ellipse cx="0" cy="0" rx="2.8" ry="4" fill="none" stroke="#9a7048" stroke-width="1.4"/>
+  <path d="M0 0l3-2" stroke="#8d633e" stroke-width="1.2"/>
+  </g><g transform="translate(217 234) rotate(-27) scale(0.86)">
+  <path d="M0 -8 L55 -8 Q62 0 55 8 L0 8 Q-7 0 0 -8Z" fill="#a77a4c" stroke="#49443c" stroke-width="2.5"/>
+  <path d="M9 -4 L47 -4" stroke="#c3a380" stroke-width="2" opacity=".65"/>
+  <ellipse cx="0" cy="0" rx="6" ry="8" fill="#d9b783" stroke="#49443c" stroke-width="2.4"/>
+  <ellipse cx="0" cy="0" rx="2.8" ry="4" fill="none" stroke="#9a7048" stroke-width="1.4"/>
+  <path d="M0 0l3-2" stroke="#8d633e" stroke-width="1.2"/>
+  </g><g transform="translate(197 219) rotate(-27) scale(0.86)">
+  <path d="M0 -8 L55 -8 Q62 0 55 8 L0 8 Q-7 0 0 -8Z" fill="#a77a4c" stroke="#49443c" stroke-width="2.5"/>
+  <path d="M9 -4 L47 -4" stroke="#c3a380" stroke-width="2" opacity=".65"/>
+  <ellipse cx="0" cy="0" rx="6" ry="8" fill="#d9b783" stroke="#49443c" stroke-width="2.4"/>
+  <ellipse cx="0" cy="0" rx="2.8" ry="4" fill="none" stroke="#9a7048" stroke-width="1.4"/>
+  <path d="M0 0l3-2" stroke="#8d633e" stroke-width="1.2"/>
+  </g><g transform="translate(214 207) rotate(-27) scale(0.78)">
+  <path d="M0 -8 L48 -8 Q55 0 48 8 L0 8 Q-7 0 0 -8Z" fill="#a77a4c" stroke="#49443c" stroke-width="2.5"/>
+  <path d="M9 -4 L40 -4" stroke="#c3a380" stroke-width="2" opacity=".65"/>
+  <ellipse cx="0" cy="0" rx="6" ry="8" fill="#d9b783" stroke="#49443c" stroke-width="2.4"/>
+  <ellipse cx="0" cy="0" rx="2.8" ry="4" fill="none" stroke="#9a7048" stroke-width="1.4"/>
+  <path d="M0 0l3-2" stroke="#8d633e" stroke-width="1.2"/>
+  </g></g><g><g transform="translate(60 239) rotate(-27) scale(0.86)">
+  <path d="M0 -8 L57 -8 Q64 0 57 8 L0 8 Q-7 0 0 -8Z" fill="#a77a4c" stroke="#49443c" stroke-width="2.5"/>
+  <path d="M9 -4 L49 -4" stroke="#c3a380" stroke-width="2" opacity=".65"/>
+  <ellipse cx="0" cy="0" rx="6" ry="8" fill="#d9b783" stroke="#49443c" stroke-width="2.4"/>
+  <ellipse cx="0" cy="0" rx="2.8" ry="4" fill="none" stroke="#9a7048" stroke-width="1.4"/>
+  <path d="M0 0l3-2" stroke="#8d633e" stroke-width="1.2"/>
+  </g><g transform="translate(95 242) rotate(-27) scale(0.86)">
+  <path d="M0 -8 L55 -8 Q62 0 55 8 L0 8 Q-7 0 0 -8Z" fill="#a77a4c" stroke="#49443c" stroke-width="2.5"/>
+  <path d="M9 -4 L47 -4" stroke="#c3a380" stroke-width="2" opacity=".65"/>
+  <ellipse cx="0" cy="0" rx="6" ry="8" fill="#d9b783" stroke="#49443c" stroke-width="2.4"/>
+  <ellipse cx="0" cy="0" rx="2.8" ry="4" fill="none" stroke="#9a7048" stroke-width="1.4"/>
+  <path d="M0 0l3-2" stroke="#8d633e" stroke-width="1.2"/>
+  </g><g transform="translate(75 227) rotate(-27) scale(0.86)">
+  <path d="M0 -8 L55 -8 Q62 0 55 8 L0 8 Q-7 0 0 -8Z" fill="#a77a4c" stroke="#49443c" stroke-width="2.5"/>
+  <path d="M9 -4 L47 -4" stroke="#c3a380" stroke-width="2" opacity=".65"/>
+  <ellipse cx="0" cy="0" rx="6" ry="8" fill="#d9b783" stroke="#49443c" stroke-width="2.4"/>
+  <ellipse cx="0" cy="0" rx="2.8" ry="4" fill="none" stroke="#9a7048" stroke-width="1.4"/>
+  <path d="M0 0l3-2" stroke="#8d633e" stroke-width="1.2"/>
+  </g><g transform="translate(92 215) rotate(-27) scale(0.78)">
+  <path d="M0 -8 L48 -8 Q55 0 48 8 L0 8 Q-7 0 0 -8Z" fill="#a77a4c" stroke="#49443c" stroke-width="2.5"/>
+  <path d="M9 -4 L40 -4" stroke="#c3a380" stroke-width="2" opacity=".65"/>
+  <ellipse cx="0" cy="0" rx="6" ry="8" fill="#d9b783" stroke="#49443c" stroke-width="2.4"/>
+  <ellipse cx="0" cy="0" rx="2.8" ry="4" fill="none" stroke="#9a7048" stroke-width="1.4"/>
+  <path d="M0 0l3-2" stroke="#8d633e" stroke-width="1.2"/>
+  </g></g><g transform="translate(119 218)"><path d="M23 0l7-3-1 7Z" fill="#c2cbc3" stroke="#49443c" stroke-width="1.7" transform="rotate(0 27 0)"/><path d="M20.3 8.4l7-3-1 7Z" fill="#c2cbc3" stroke="#49443c" stroke-width="1.7" transform="rotate(25.714285714285715 24.3 8.4)"/><path d="M12.8 15.2l7-3-1 7Z" fill="#c2cbc3" stroke="#49443c" stroke-width="1.7" transform="rotate(51.42857142857143 16.8 15.2)"/><path d="M2 19l7-3-1 7Z" fill="#c2cbc3" stroke="#49443c" stroke-width="1.7" transform="rotate(77.14285714285714 6 19)"/><path d="M-10 19l7-3-1 7Z" fill="#c2cbc3" stroke="#49443c" stroke-width="1.7" transform="rotate(102.85714285714286 -6 19)"/><path d="M-20.8 15.2l7-3-1 7Z" fill="#c2cbc3" stroke="#49443c" stroke-width="1.7" transform="rotate(128.57142857142858 -16.8 15.2)"/><path d="M-28.3 8.4l7-3-1 7Z" fill="#c2cbc3" stroke="#49443c" stroke-width="1.7" transform="rotate(154.28571428571428 -24.3 8.4)"/><path d="M-31 0l7-3-1 7Z" fill="#c2cbc3" stroke="#49443c" stroke-width="1.7" transform="rotate(180 -27 0)"/><path d="M-28.3 -8.4l7-3-1 7Z" fill="#c2cbc3" stroke="#49443c" stroke-width="1.7" transform="rotate(205.71428571428572 -24.3 -8.4)"/><path d="M-20.8 -15.2l7-3-1 7Z" fill="#c2cbc3" stroke="#49443c" stroke-width="1.7" transform="rotate(231.42857142857142 -16.8 -15.2)"/><path d="M-10 -19l7-3-1 7Z" fill="#c2cbc3" stroke="#49443c" stroke-width="1.7" transform="rotate(257.14285714285717 -6 -19)"/><path d="M2 -19l7-3-1 7Z" fill="#c2cbc3" stroke="#49443c" stroke-width="1.7" transform="rotate(282.85714285714283 6 -19)"/><path d="M12.8 -15.2l7-3-1 7Z" fill="#c2cbc3" stroke="#49443c" stroke-width="1.7" transform="rotate(308.57142857142856 16.8 -15.2)"/><path d="M20.3 -8.4l7-3-1 7Z" fill="#c2cbc3" stroke="#49443c" stroke-width="1.7" transform="rotate(334.2857142857143 24.3 -8.4)"/><ellipse cx="0" cy="0" rx="24" ry="17.3" fill="url(#lumberMill-metal)" stroke-width="2.8" /><ellipse cx="0" cy="0" rx="6.7" ry="4.8" fill="#65736d" stroke-width="2.2" /><path d="M-14.399999999999999 -6Q0 -16.79999999999999713.200000000000001 -5.28" fill="none" stroke="#fbf7e8" stroke-width="2.3" opacity=".8"/><path d="M-31 16L26-13L35-5L-22 25Z" fill="#9b7449" stroke="#49443c" stroke-width="2.4"/></g><g transform="translate(183 235) scale(0.8) translate(0 -20)"><g><polygon points="-17,0 0,10 0,32 -17,22" fill="#b88e5e" stroke-width="2.5" />
+  <polygon points="0,10 17,0 17,22 0,32" fill="#ac8455" stroke-width="2.5" />
+  <polygon points="0,-10 17,0 0,10 -17,0" fill="#b58a58" stroke-width="2.5" />
+  </g>
+  <path d="M-12 3L0 9V28M12 3L0 9M-12 15L0 21L12 15" fill="none" stroke="#76583b" stroke-width="2"/></g></g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320">
+<defs>
+  <linearGradient id="recycler-roof" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a8dfc2"/><stop offset="1" stop-color="#70b99a"/></linearGradient>
+  <linearGradient id="recycler-left" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#70b99a"/><stop offset="1" stop-color="#47876f"/></linearGradient>
+  <linearGradient id="recycler-right" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#70b99a"/><stop offset="1" stop-color="#47876f"/></linearGradient>
+  <linearGradient id="recycler-metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e5e4d9"/><stop offset=".55" stop-color="#aeb8b2"/><stop offset="1" stop-color="#7e8d88"/></linearGradient>
+  <filter id="recycler-shadow" x="-30%" y="-40%" width="160%" height="190%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<ellipse cx="161" cy="263" rx="96" ry="25" fill="#554b3e" opacity=".17" filter="url(#recycler-shadow)"/>
+<g stroke="#49443c" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+  <!-- hand-cut concrete plot -->
+  <path d="M55 213 Q57 207 65 204 L151 158 Q160 153 170 158 L262 207 Q268 211 262 216 L171 267 Q161 272 151 266 L58 219 Q52 216 55 213Z" fill="#d8d1c0"/>
+  <path d="M66 211 L160 163 L252 211 L161 259Z" fill="#eee8db" stroke-width="2.2" stroke-dasharray="6 5"/>
+  <path d="M75 222 l20 10 M229 224 l18-10 M146 254 l14 7" fill="none" stroke="#b4a893" stroke-width="2"/>
+  <g transform="translate(8 10)">
+  <!-- left wall -->
+  <path d="M77 157 L157 199 L157 244 L78 203 Q74 200 75 194 L77 157Z" fill="url(#recycler-left)"/>
+  <!-- right wall -->
+  <path d="M157 199 L241 155 L242 201 L163 244 Q158 247 157 244Z" fill="url(#recycler-right)"/>
+  <!-- roof -->
+  <path d="M73 155 L157 111 Q161 109 166 112 L245 154 Q250 157 244 160 L161 204 Q157 207 152 203 L75 162 Q69 158 73 155Z" fill="url(#recycler-roof)"/>
+  <path d="M83 157 L160 117 L234 156 L158 196Z" fill="none" stroke="#e0f5df" stroke-width="2.2" opacity=".65"/>
+  <path d="M89 176 l25 13 v20 l-25-13Z" fill="#596d68" stroke-width="2.4"/>
+  <path d="M93 181 l17 9 M93 187 l17 9" fill="none" stroke="#b8d6cb" stroke-width="2"/>
+  <path d="M177 202 l20-10 v27 l-20 10Z" fill="#5b655f" stroke-width="2.4"/>
+  <path d="M207 187 l22-11 v18 l-22 11Z" fill="#f2d98b" stroke-width="2.3"/>
+  <path d="M211 190 l14-7 M211 196 l14-7" fill="none" stroke="#8c7651" stroke-width="1.8"/>
+  <path d="M82 202 l16 8 M135 230 l13 7 M172 235 l17-9" fill="none" stroke="#e0f5df" stroke-width="2" opacity=".7"/>
+  <circle cx="146" cy="218" r="2.3" fill="#49443c" stroke="none"/><circle cx="88" cy="190" r="2" fill="#49443c" stroke="none"/>
+</g>
+  <!-- round treatment tank -->
+  <path d="M100 127 Q101 116 116 111 L143 111 Q158 117 158 128 L157 177 Q154 190 129 192 Q104 189 101 177Z" fill="#9ccfb4"/>
+  <ellipse cx="129" cy="127" rx="29" ry="14" fill="#d8ead8"/>
+  <ellipse cx="129" cy="126" rx="19" ry="8" fill="#6cae91" stroke-width="2.5"/>
+  <path d="M107 143 Q129 154 152 143 M106 163 Q129 174 153 163" fill="none" stroke="#e3f0dd" stroke-width="3"/>
+  <path d="M124 151 C113 143 116 135 124 132 C127 139 135 141 134 149 C132 155 128 157 124 151Z" fill="#eaf1d7" stroke-width="2.2"/>
+  <path d="M157 158 C177 151 184 163 177 177" fill="none" stroke="#49443c" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M157 158 C177 151 184 163 177 177" fill="none" stroke="#91a398" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M157 158 C177 151 184 163 177 177" fill="none" stroke="#eef0e5" stroke-width="2" opacity=".65" stroke-linecap="round"/>
+  <path d="M101 164 C83 158 74 169 79 183" fill="none" stroke="#49443c" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M101 164 C83 158 74 169 79 183" fill="none" stroke="#91a398" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M101 164 C83 158 74 169 79 183" fill="none" stroke="#eef0e5" stroke-width="2" opacity=".65" stroke-linecap="round"/>
+  <!-- sorting bins -->
+  <path d="M190 177 l25-13 22 12-25 14Z" fill="#d8c887"/>
+  <path d="M190 177 v25 l22 12 v-24Z" fill="#a69a63"/>
+  <path d="M212 190 l25-14 v24 l-25 14Z" fill="#807e58"/>
+  <path d="M196 177 l18-9 15 8-18 10Z" fill="#5e6a5b" stroke-width="2"/>
+  <path d="M197 202 l9 5 M221 202 l10-6" stroke="#d9d5b9" stroke-width="2.5"/>
+  <path d="M175 218 c-10-13 4-20 11-10 C190 196 202 204 195 216 C190 225 181 226 175 218Z" fill="#78bd91" stroke-width="2.3"/>
+</g>
+</svg>

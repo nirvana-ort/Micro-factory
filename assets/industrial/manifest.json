@@ -1,0 +1,423 @@
+{
+  "schema": "mini-factory.industrial-assets/v1",
+  "generator": "node assets/source/generate-industrial.cjs",
+  "style": "fixed dimetric 2.5D, warm ink, paper grain, hand-cut ground plots; transparent SVG background",
+  "placement": {
+    "scale": "displayWidth / source width; screen position = target - anchor * scale",
+    "building": {
+      "sourceWidth": 320,
+      "anchor": [
+        160,
+        276
+      ],
+      "recommendedDisplayWidth": [
+        104,
+        132
+      ]
+    },
+    "terrain": {
+      "sourceWidth": 256,
+      "anchor": [
+        128,
+        168
+      ]
+    },
+    "resources": {
+      "sourceWidth": 64,
+      "anchor": [
+        32,
+        56
+      ],
+      "recommendedDisplayWidth": [
+        24,
+        32
+      ]
+    }
+  },
+  "buildings": {
+    "ironMine": {
+      "path": "assets/industrial/ironMine.svg",
+      "width": 320,
+      "height": 320,
+      "viewBox": "0 0 320 320",
+      "anchor": [
+        160,
+        276
+      ],
+      "groundCenter": [
+        160,
+        211
+      ],
+      "palette": {
+        "roof": "#d8b35f",
+        "wall": "#b9914b",
+        "accent": "#65736d",
+        "glass": "#b8d4c8"
+      }
+    },
+    "lumberMill": {
+      "path": "assets/industrial/lumberMill.svg",
+      "width": 320,
+      "height": 320,
+      "viewBox": "0 0 320 320",
+      "anchor": [
+        160,
+        276
+      ],
+      "groundCenter": [
+        160,
+        211
+      ],
+      "palette": {
+        "roof": "#88a86d",
+        "wall": "#9a744a",
+        "accent": "#5d7255",
+        "glass": "#c8d9b4"
+      }
+    },
+    "silicaMine": {
+      "path": "assets/industrial/silicaMine.svg",
+      "width": 320,
+      "height": 320,
+      "viewBox": "0 0 320 320",
+      "anchor": [
+        160,
+        276
+      ],
+      "groundCenter": [
+        160,
+        211
+      ],
+      "palette": {
+        "roof": "#91d1d5",
+        "wall": "#b8c9bd",
+        "accent": "#568f9a",
+        "glass": "#dcf2ec"
+      }
+    },
+    "copperMine": {
+      "path": "assets/industrial/copperMine.svg",
+      "width": 320,
+      "height": 320,
+      "viewBox": "0 0 320 320",
+      "anchor": [
+        160,
+        276
+      ],
+      "groundCenter": [
+        160,
+        211
+      ],
+      "palette": {
+        "roof": "#72b5a1",
+        "wall": "#a78355",
+        "accent": "#b96f45",
+        "glass": "#b7e0d3"
+      }
+    },
+    "alloyFoundry": {
+      "path": "assets/industrial/alloyFoundry.svg",
+      "width": 320,
+      "height": 320,
+      "viewBox": "0 0 320 320",
+      "anchor": [
+        160,
+        276
+      ],
+      "groundCenter": [
+        160,
+        211
+      ],
+      "palette": {
+        "roof": "#df8c62",
+        "wall": "#ad6650",
+        "accent": "#6e5b52",
+        "glass": "#f4c184"
+      }
+    },
+    "sawmill": {
+      "path": "assets/industrial/sawmill.svg",
+      "width": 320,
+      "height": 320,
+      "viewBox": "0 0 320 320",
+      "anchor": [
+        160,
+        276
+      ],
+      "groundCenter": [
+        160,
+        211
+      ],
+      "palette": {
+        "roof": "#d8ae58",
+        "wall": "#b4824c",
+        "accent": "#725c45",
+        "glass": "#c9dfcf"
+      }
+    },
+    "chipPlant": {
+      "path": "assets/industrial/chipPlant.svg",
+      "width": 320,
+      "height": 320,
+      "viewBox": "0 0 320 320",
+      "anchor": [
+        160,
+        276
+      ],
+      "groundCenter": [
+        160,
+        211
+      ],
+      "palette": {
+        "roof": "#a9dbe4",
+        "wall": "#d4ded8",
+        "accent": "#568da5",
+        "glass": "#75c8dc"
+      }
+    },
+    "machineryPlant": {
+      "path": "assets/industrial/machineryPlant.svg",
+      "width": 320,
+      "height": 320,
+      "viewBox": "0 0 320 320",
+      "anchor": [
+        160,
+        276
+      ],
+      "groundCenter": [
+        160,
+        211
+      ],
+      "palette": {
+        "roof": "#aa96cf",
+        "wall": "#858594",
+        "accent": "#5c596d",
+        "glass": "#a9d5d5"
+      }
+    },
+    "furniturePlant": {
+      "path": "assets/industrial/furniturePlant.svg",
+      "width": 320,
+      "height": 320,
+      "viewBox": "0 0 320 320",
+      "anchor": [
+        160,
+        276
+      ],
+      "groundCenter": [
+        160,
+        211
+      ],
+      "palette": {
+        "roof": "#dda08e",
+        "wall": "#c18b68",
+        "accent": "#6d8b72",
+        "glass": "#f2d7a5"
+      }
+    },
+    "electronicsPlant": {
+      "path": "assets/industrial/electronicsPlant.svg",
+      "width": 320,
+      "height": 320,
+      "viewBox": "0 0 320 320",
+      "anchor": [
+        160,
+        276
+      ],
+      "groundCenter": [
+        160,
+        211
+      ],
+      "palette": {
+        "roof": "#a7a0dc",
+        "wall": "#858ba6",
+        "accent": "#5c5b82",
+        "glass": "#83d4d9"
+      }
+    },
+    "power": {
+      "path": "assets/industrial/power.svg",
+      "width": 320,
+      "height": 320,
+      "viewBox": "0 0 320 320",
+      "anchor": [
+        160,
+        276
+      ],
+      "groundCenter": [
+        160,
+        211
+      ],
+      "palette": {
+        "roof": "#e4aa78",
+        "wall": "#b88b6c",
+        "accent": "#7a6658",
+        "glass": "#f4d68c"
+      }
+    },
+    "recycler": {
+      "path": "assets/industrial/recycler.svg",
+      "width": 320,
+      "height": 320,
+      "viewBox": "0 0 320 320",
+      "anchor": [
+        160,
+        276
+      ],
+      "groundCenter": [
+        160,
+        211
+      ],
+      "palette": {
+        "roof": "#8fd0ad",
+        "wall": "#91b6a0",
+        "accent": "#4e826c",
+        "glass": "#c8ead6"
+      }
+    }
+  },
+  "terrain": {
+    "forest-a": {
+      "path": "assets/industrial/forest-a.svg",
+      "width": 256,
+      "height": 180,
+      "viewBox": "0 0 256 180",
+      "anchor": [
+        128,
+        168
+      ]
+    },
+    "forest-b": {
+      "path": "assets/industrial/forest-b.svg",
+      "width": 256,
+      "height": 180,
+      "viewBox": "0 0 256 180",
+      "anchor": [
+        128,
+        168
+      ]
+    },
+    "wilderness": {
+      "path": "assets/industrial/wilderness.svg",
+      "width": 256,
+      "height": 180,
+      "viewBox": "0 0 256 180",
+      "anchor": [
+        128,
+        168
+      ]
+    },
+    "cleared": {
+      "path": "assets/industrial/cleared.svg",
+      "width": 256,
+      "height": 180,
+      "viewBox": "0 0 256 180",
+      "anchor": [
+        128,
+        168
+      ]
+    }
+  },
+  "resources": {
+    "iron": {
+      "path": "assets/industrial/resources/iron.svg",
+      "width": 64,
+      "height": 64,
+      "viewBox": "0 0 64 64",
+      "anchor": [
+        32,
+        56
+      ]
+    },
+    "wood": {
+      "path": "assets/industrial/resources/wood.svg",
+      "width": 64,
+      "height": 64,
+      "viewBox": "0 0 64 64",
+      "anchor": [
+        32,
+        56
+      ]
+    },
+    "silica": {
+      "path": "assets/industrial/resources/silica.svg",
+      "width": 64,
+      "height": 64,
+      "viewBox": "0 0 64 64",
+      "anchor": [
+        32,
+        56
+      ]
+    },
+    "copper": {
+      "path": "assets/industrial/resources/copper.svg",
+      "width": 64,
+      "height": 64,
+      "viewBox": "0 0 64 64",
+      "anchor": [
+        32,
+        56
+      ]
+    },
+    "alloy": {
+      "path": "assets/industrial/resources/alloy.svg",
+      "width": 64,
+      "height": 64,
+      "viewBox": "0 0 64 64",
+      "anchor": [
+        32,
+        56
+      ]
+    },
+    "planks": {
+      "path": "assets/industrial/resources/planks.svg",
+      "width": 64,
+      "height": 64,
+      "viewBox": "0 0 64 64",
+      "anchor": [
+        32,
+        56
+      ]
+    },
+    "chips": {
+      "path": "assets/industrial/resources/chips.svg",
+      "width": 64,
+      "height": 64,
+      "viewBox": "0 0 64 64",
+      "anchor": [
+        32,
+        56
+      ]
+    },
+    "machinery": {
+      "path": "assets/industrial/resources/machinery.svg",
+      "width": 64,
+      "height": 64,
+      "viewBox": "0 0 64 64",
+      "anchor": [
+        32,
+        56
+      ]
+    },
+    "furniture": {
+      "path": "assets/industrial/resources/furniture.svg",
+      "width": 64,
+      "height": 64,
+      "viewBox": "0 0 64 64",
+      "anchor": [
+        32,
+        56
+      ]
+    },
+    "electronics": {
+      "path": "assets/industrial/resources/electronics.svg",
+      "width": 64,
+      "height": 64,
+      "viewBox": "0 0 64 64",
+      "anchor": [
+        32,
+        56
+      ]
+    }
+  }
+}

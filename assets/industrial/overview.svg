@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1320" viewBox="0 0 1200 1320">
+<rect width="1200" height="1320" fill="#f4efe4"/>
+<g font-family="sans-serif" fill="#49443c"><rect x="5" y="5" width="290" height="282" rx="18" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="ironMine.svg" x="-10" y="-12" width="320" height="320"/>
+  <text x="150" y="283" text-anchor="middle" font-size="16">ironMine · 铁矿场</text><rect x="305" y="5" width="290" height="282" rx="18" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="lumberMill.svg" x="290" y="-12" width="320" height="320"/>
+  <text x="450" y="283" text-anchor="middle" font-size="16">lumberMill · 伐木场</text><rect x="605" y="5" width="290" height="282" rx="18" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="silicaMine.svg" x="590" y="-12" width="320" height="320"/>
+  <text x="750" y="283" text-anchor="middle" font-size="16">silicaMine · 硅砂矿</text><rect x="905" y="5" width="290" height="282" rx="18" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="copperMine.svg" x="890" y="-12" width="320" height="320"/>
+  <text x="1050" y="283" text-anchor="middle" font-size="16">copperMine · 铜矿场</text><rect x="5" y="297" width="290" height="282" rx="18" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="alloyFoundry.svg" x="-10" y="280" width="320" height="320"/>
+  <text x="150" y="575" text-anchor="middle" font-size="16">alloyFoundry · 合金厂</text><rect x="305" y="297" width="290" height="282" rx="18" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="sawmill.svg" x="290" y="280" width="320" height="320"/>
+  <text x="450" y="575" text-anchor="middle" font-size="16">sawmill · 板材厂</text><rect x="605" y="297" width="290" height="282" rx="18" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="chipPlant.svg" x="590" y="280" width="320" height="320"/>
+  <text x="750" y="575" text-anchor="middle" font-size="16">chipPlant · 芯片厂</text><rect x="905" y="297" width="290" height="282" rx="18" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="machineryPlant.svg" x="890" y="280" width="320" height="320"/>
+  <text x="1050" y="575" text-anchor="middle" font-size="16">machineryPlant · 机械厂</text><rect x="5" y="589" width="290" height="282" rx="18" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="furniturePlant.svg" x="-10" y="572" width="320" height="320"/>
+  <text x="150" y="867" text-anchor="middle" font-size="16">furniturePlant · 家具厂</text><rect x="305" y="589" width="290" height="282" rx="18" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="electronicsPlant.svg" x="290" y="572" width="320" height="320"/>
+  <text x="450" y="867" text-anchor="middle" font-size="16">electronicsPlant · 电子厂</text><rect x="605" y="589" width="290" height="282" rx="18" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="power.svg" x="590" y="572" width="320" height="320"/>
+  <text x="750" y="867" text-anchor="middle" font-size="16">power · 发电厂</text><rect x="905" y="589" width="290" height="282" rx="18" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="recycler.svg" x="890" y="572" width="320" height="320"/>
+  <text x="1050" y="867" text-anchor="middle" font-size="16">recycler · 回收站</text><image href="forest-a.svg" x="12" y="912" width="256" height="180"/>
+  <text x="140" y="1107" text-anchor="middle" font-size="15">forest-a</text><image href="forest-b.svg" x="307" y="912" width="256" height="180"/>
+  <text x="435" y="1107" text-anchor="middle" font-size="15">forest-b</text><image href="wilderness.svg" x="602" y="912" width="256" height="180"/>
+  <text x="730" y="1107" text-anchor="middle" font-size="15">wilderness</text><image href="cleared.svg" x="897" y="912" width="256" height="180"/>
+  <text x="1025" y="1107" text-anchor="middle" font-size="15">cleared</text><rect x="8" y="1120" width="104" height="140" rx="15" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="resources/iron.svg" x="28" y="1132" width="64" height="64"/>
+  <text x="60" y="1221" text-anchor="middle" font-size="14">iron</text>
+  <text x="60" y="1243" text-anchor="middle" font-size="12" fill="#776e61">铁矿石</text><rect x="128" y="1120" width="104" height="140" rx="15" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="resources/wood.svg" x="148" y="1132" width="64" height="64"/>
+  <text x="180" y="1221" text-anchor="middle" font-size="14">wood</text>
+  <text x="180" y="1243" text-anchor="middle" font-size="12" fill="#776e61">木材</text><rect x="248" y="1120" width="104" height="140" rx="15" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="resources/silica.svg" x="268" y="1132" width="64" height="64"/>
+  <text x="300" y="1221" text-anchor="middle" font-size="14">silica</text>
+  <text x="300" y="1243" text-anchor="middle" font-size="12" fill="#776e61">硅砂</text><rect x="368" y="1120" width="104" height="140" rx="15" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="resources/copper.svg" x="388" y="1132" width="64" height="64"/>
+  <text x="420" y="1221" text-anchor="middle" font-size="14">copper</text>
+  <text x="420" y="1243" text-anchor="middle" font-size="12" fill="#776e61">铜矿石</text><rect x="488" y="1120" width="104" height="140" rx="15" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="resources/alloy.svg" x="508" y="1132" width="64" height="64"/>
+  <text x="540" y="1221" text-anchor="middle" font-size="14">alloy</text>
+  <text x="540" y="1243" text-anchor="middle" font-size="12" fill="#776e61">合金</text><rect x="608" y="1120" width="104" height="140" rx="15" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="resources/planks.svg" x="628" y="1132" width="64" height="64"/>
+  <text x="660" y="1221" text-anchor="middle" font-size="14">planks</text>
+  <text x="660" y="1243" text-anchor="middle" font-size="12" fill="#776e61">板材</text><rect x="728" y="1120" width="104" height="140" rx="15" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="resources/chips.svg" x="748" y="1132" width="64" height="64"/>
+  <text x="780" y="1221" text-anchor="middle" font-size="14">chips</text>
+  <text x="780" y="1243" text-anchor="middle" font-size="12" fill="#776e61">芯片</text><rect x="848" y="1120" width="104" height="140" rx="15" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="resources/machinery.svg" x="868" y="1132" width="64" height="64"/>
+  <text x="900" y="1221" text-anchor="middle" font-size="14">machinery</text>
+  <text x="900" y="1243" text-anchor="middle" font-size="12" fill="#776e61">机械</text><rect x="968" y="1120" width="104" height="140" rx="15" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="resources/furniture.svg" x="988" y="1132" width="64" height="64"/>
+  <text x="1020" y="1221" text-anchor="middle" font-size="14">furniture</text>
+  <text x="1020" y="1243" text-anchor="middle" font-size="12" fill="#776e61">家具</text><rect x="1088" y="1120" width="104" height="140" rx="15" fill="#fffaf0" stroke="#d6c9b4"/>
+  <image href="resources/electronics.svg" x="1108" y="1132" width="64" height="64"/>
+  <text x="1140" y="1221" text-anchor="middle" font-size="14">electronics</text>
+  <text x="1140" y="1243" text-anchor="middle" font-size="12" fill="#776e61">电子设备</text></g></svg>

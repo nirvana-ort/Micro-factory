@@ -1,0 +1,54 @@
+{
+  "name": "micro-workshop",
+  "version": "0.8.0",
+  "private": true,
+  "description": "微型工坊 - 8 人工业竞技、排行榜淘汰与地产竞价",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/arena.test.js",
+    "build:win": "electron-builder --win portable --config.win.artifactName=微型工坊-${version}-八人竞技-Windows-x64.${ext} --config.portable.artifactName=微型工坊-${version}-八人竞技-Windows-x64.${ext}",
+    "pack:dir": "electron-builder --win dir"
+  },
+  "author": "微型工厂项目",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "electron": "^39.2.7",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.microfactory.pollutioncapacity",
+    "productName": "微型工坊",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "index.html",
+      "styles.css",
+      "game.js",
+      "app.js",
+      "arena.js",
+      "arena-app.js",
+      "arena.css",
+      "audio.js",
+      "assets/**/*",
+      "!assets/industrial/overview.png",
+      "electron/**/*",
+      "package.json"
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ],
+      "artifactName": "微型工坊-${version}-Windows-x64.${ext}"
+    },
+    "portable": {
+      "artifactName": "微型工坊-${version}-Windows-x64.${ext}"
+    },
+    "compression": "normal"
+  }
+}

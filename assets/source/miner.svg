@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320">
+<defs>
+  <linearGradient id="miner-roof" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5d879"/><stop offset="1" stop-color="#d6a94e"/></linearGradient>
+  <linearGradient id="miner-left" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6a94e"/><stop offset="1" stop-color="#a87935"/></linearGradient>
+  <linearGradient id="miner-right" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d6a94e"/><stop offset="1" stop-color="#a87935"/></linearGradient>
+  <linearGradient id="miner-metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e5e4d9"/><stop offset=".55" stop-color="#aeb8b2"/><stop offset="1" stop-color="#7e8d88"/></linearGradient>
+  <filter id="miner-shadow" x="-30%" y="-40%" width="160%" height="190%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<ellipse cx="161" cy="263" rx="96" ry="25" fill="#554b3e" opacity=".17" filter="url(#miner-shadow)"/>
+<g stroke="#49443c" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+  <!-- hand-cut concrete plot -->
+  <path d="M55 213 Q57 207 65 204 L151 158 Q160 153 170 158 L262 207 Q268 211 262 216 L171 267 Q161 272 151 266 L58 219 Q52 216 55 213Z" fill="#d8d1c0"/>
+  <path d="M66 211 L160 163 L252 211 L161 259Z" fill="#eee8db" stroke-width="2.2" stroke-dasharray="6 5"/>
+  <path d="M75 222 l20 10 M229 224 l18-10 M146 254 l14 7" fill="none" stroke="#b4a893" stroke-width="2"/>
+  <g transform="translate(0 0)">
+  <!-- left wall -->
+  <path d="M77 157 L157 199 L157 244 L78 203 Q74 200 75 194 L77 157Z" fill="url(#miner-left)"/>
+  <!-- right wall -->
+  <path d="M157 199 L241 155 L242 201 L163 244 Q158 247 157 244Z" fill="url(#miner-right)"/>
+  <!-- roof -->
+  <path d="M73 155 L157 111 Q161 109 166 112 L245 154 Q250 157 244 160 L161 204 Q157 207 152 203 L75 162 Q69 158 73 155Z" fill="url(#miner-roof)"/>
+  <path d="M83 157 L160 117 L234 156 L158 196Z" fill="none" stroke="#fff0ad" stroke-width="2.2" opacity=".65"/>
+  <path d="M89 176 l25 13 v20 l-25-13Z" fill="#596d68" stroke-width="2.4"/>
+  <path d="M93 181 l17 9 M93 187 l17 9" fill="none" stroke="#b8d6cb" stroke-width="2"/>
+  <path d="M177 202 l20-10 v27 l-20 10Z" fill="#5b655f" stroke-width="2.4"/>
+  <path d="M207 187 l22-11 v18 l-22 11Z" fill="#f2d98b" stroke-width="2.3"/>
+  <path d="M211 190 l14-7 M211 196 l14-7" fill="none" stroke="#8c7651" stroke-width="1.8"/>
+  <path d="M82 202 l16 8 M135 230 l13 7 M172 235 l17-9" fill="none" stroke="#fff0ad" stroke-width="2" opacity=".7"/>
+  <circle cx="146" cy="218" r="2.3" fill="#49443c" stroke="none"/><circle cx="88" cy="190" r="2" fill="#49443c" stroke="none"/>
+</g>
+  <g transform="translate(205 142) scale(0.72)">
+  <path d="M0 0 L22-11 L23-65 L1-54Z" fill="#b9b4a7"/>
+  <path d="M22-11 L36-19 L36-72 L23-65Z" fill="#8d938c"/>
+  <path d="M-3-55 L22-68 L40-59 L15-46Z" fill="#d5d2c5"/>
+  <ellipse cx="18" cy="-58" rx="12" ry="5" transform="rotate(26 18 -58)" fill="#555850" stroke-width="2.5"/>
+  <path d="M5-35 l14-7 M5-24 l14-7" stroke="#e1d9c8" stroke-width="3"/>
+  <path d="M16-76 C4-88 26-91 15-103 C8-112 21-116 27-121" fill="none" stroke="#a9aaa0" stroke-width="7" opacity=".55"/>
+</g>
+  <!-- raised ore hopper and conveyor -->
+  <path d="M61 142 L105 121 L133 137 L88 160Z" fill="#e9bd57"/>
+  <path d="M61 142 L88 160 L88 190 L63 176Z" fill="#bd8c3d"/>
+  <path d="M88 160 L133 137 L132 165 L88 190Z" fill="#d5a347"/>
+  <path d="M70 143 L104 127 L123 138 L88 155Z" fill="#5d5a4d" stroke-width="2.5"/>
+  <path d="M76 139 l8-10 10 5 7-8 11 10-20 10Z" fill="#8c8170" stroke-width="2"/>
+  <path d="M104 184 C91 196 77 201 62 195" fill="none" stroke="#49443c" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M104 184 C91 196 77 201 62 195" fill="none" stroke="#8d968c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M104 184 C91 196 77 201 62 195" fill="none" stroke="#eef0e5" stroke-width="2" opacity=".65" stroke-linecap="round"/>
+  <path d="M115 199 L194 158 L211 167 L130 210Z" fill="#6d746b"/>
+  <path d="M119 192 L197 151 L211 158 L132 201Z" fill="#4e5751"/>
+  <path d="M128 190 l9 5 M143 182 l9 5 M158 174 l9 5 M173 166 l9 5 M188 158 l9 5" stroke="#d7c69e" stroke-width="3"/>
+  <circle cx="124" cy="203" r="8" fill="#c6b58e"/><circle cx="202" cy="162" r="7" fill="#c6b58e"/>
+  <path d="M218 207 l17-9 15 8-17 10Z" fill="#a78351"/><path d="M218 207 v13 l15 8 v-12Z" fill="#806442"/><path d="M233 216 l17-10 v12 l-17 10Z" fill="#967449"/>
+  <path d="M48 226 l10-5 9 5-10 6Z" fill="#9a8d77" stroke-width="2"/>
+</g>
+</svg>

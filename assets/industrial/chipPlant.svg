@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-label="芯片厂">
+<defs>
+  <linearGradient id="chipPlant-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c5e5e8"/><stop offset="1" stop-color="#a9dbe4"/></linearGradient>
+  <linearGradient id="chipPlant-left" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6dfd9"/><stop offset="1" stop-color="#bbc4be"/></linearGradient>
+  <linearGradient id="chipPlant-right" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9d2cc"/><stop offset="1" stop-color="#adb4ae"/></linearGradient>
+  <linearGradient id="chipPlant-metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f0e4"/><stop offset=".52" stop-color="#b5beb6"/><stop offset="1" stop-color="#778780"/></linearGradient>
+  <linearGradient id="chipPlant-glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b3dfe5"/><stop offset="1" stop-color="#75c8dc"/></linearGradient>
+  <linearGradient id="chipPlant-fire" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe8a1"/><stop offset=".55" stop-color="#f5a34f"/><stop offset="1" stop-color="#d86143"/></linearGradient>
+  <filter id="chipPlant-shadow" x="-35%" y="-50%" width="170%" height="210%"><feGaussianBlur stdDeviation="5"/></filter>
+  <pattern id="chipPlant-grain" width="19" height="19" patternUnits="userSpaceOnUse">
+    <path d="M2 5l5-2M11 14l4-1M15 4l2 2M5 16l3 1" fill="none" stroke="#49443c" stroke-width=".8" opacity=".25"/>
+    <circle cx="9" cy="9" r=".7" fill="#49443c" stroke="none" opacity=".22"/>
+  </pattern>
+  <clipPath id="chipPlant-plot-clip"><path d="M47 204 Q50 199 58 195 L151 145 Q160 140 170 145 L265 196 Q276 202 268 208 L169 267 Q160 272 151 267 L51 213 Q43 209 47 204Z"/></clipPath>
+</defs>
+<ellipse cx="160" cy="253" rx="94" ry="23" fill="#554b3e" opacity=".18" filter="url(#chipPlant-shadow)" stroke="none"/>
+<g stroke="#49443c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M47 207 L151 263 L151 275 L50 220 Q43 216 47 207Z" fill="#c2b49e"/>
+  <path d="M151 263 L270 204 L269 216 L169 274 Q159 280 151 275Z" fill="#a99b86"/>
+  <path d="M47 204 Q50 199 58 195 L151 145 Q160 140 170 145 L265 196 Q276 202 268 208 L169 267 Q160 272 151 267 L51 213 Q43 209 47 204Z" fill="#e9dfcd"/>
+  <g clip-path="url(#chipPlant-plot-clip)" stroke="none" opacity=".24"><rect x="42" y="140" width="236" height="137" fill="url(#chipPlant-grain)"/></g>
+  <path d="M70 222l19 10M231 222l18-10M143 256l13 7M181 254l15-8" fill="none" stroke="#aa9c86" stroke-width="2.1" opacity=".75"/>
+  <path d="M55 211 Q102 235 151 262" fill="none" stroke="#f6efdf" stroke-width="2" opacity=".55"/>
+<g><polygon points="81,157 158,193.5 158,236.5 81,200" fill="url(#chipPlant-left)" stroke-width="3.1" />
+  <polygon points="158,193.5 235,157 235,200 158,236.5" fill="url(#chipPlant-right)" stroke-width="3.1" />
+  <polygon points="158,120.5 235,157 158,193.5 81,157" fill="url(#chipPlant-top)" stroke-width="3.1" />
+  <polygon points="158,120.5 235,157 158,193.5 81,157" fill="url(#chipPlant-grain)" stroke-width="0" opacity=".28" stroke="none"/></g><g><polygon points="73,151 158,193.5 158,201.5 73,159" fill="#bbc4be" stroke-width="3.1" />
+  <polygon points="158,193.5 243,151 243,159 158,201.5" fill="#adb4ae" stroke-width="3.1" />
+  <polygon points="158,108.5 243,151 158,193.5 73,151" fill="url(#chipPlant-top)" stroke-width="3.3" />
+  <polygon points="158,108.5 243,151 158,193.5 73,151" fill="url(#chipPlant-grain)" stroke-width="0" opacity=".3" stroke="none"/>
+  <path d="M100.2 151 L158 123 L215.8 151 M100.2 151 L158 179.1 L215.8 151" fill="none" stroke="#9ac6ce" stroke-width="2" opacity=".5"/></g><polygon points="93.3,173.2 108.7,180.5 108.7,194.6 93.3,187.4" fill="url(#chipPlant-glass)" stroke-width="2.3" />
+  <line x1="101" y1="176.8" x2="101" y2="191" stroke="#49443c" stroke-width="1.7" /><line x1="93.3" y1="180.3" x2="108.7" y2="187.6" stroke="#49443c" stroke-width="1.7" />
+  <polygon points="95.2,175.6 106.8,181.1 106.8,183.8 95.2,178.4" fill="none" stroke-width="1.2" stroke="#c1e4e7" opacity=".8"/><polygon points="118,184.8 133.4,192.1 133.4,206.3 118,199" fill="url(#chipPlant-glass)" stroke-width="2.3" />
+  <line x1="125.7" y1="188.5" x2="125.7" y2="202.7" stroke="#49443c" stroke-width="1.7" /><line x1="118" y1="191.9" x2="133.4" y2="199.2" stroke="#49443c" stroke-width="1.7" />
+  <polygon points="119.9,187.3 131.4,192.7 131.4,195.5 119.9,190.1" fill="none" stroke-width="1.2" stroke="#c1e4e7" opacity=".8"/><polygon points="198.8,184.5 216.5,176.1 216.5,190.3 198.8,198.7" fill="url(#chipPlant-glass)" stroke-width="2.3" />
+  <line x1="207.7" y1="180.3" x2="207.7" y2="194.5" stroke="#49443c" stroke-width="1.7" /><line x1="198.8" y1="191.6" x2="216.5" y2="183.2" stroke="#49443c" stroke-width="1.7" />
+  <polygon points="200.7,185.1 214.6,178.5 214.6,181.3 200.7,187.9" fill="none" stroke-width="1.2" stroke="#c1e4e7" opacity=".8"/><polygon points="165.7,202.8 182.6,194.7 182.6,224 165.7,232" fill="#9ea49e" stroke-width="2.5" /><circle cx="179.9" cy="211.5" r="1.8" fill="#f1d58a" stroke-width="0" /><polygon points="85.6,193.2 153.4,225.3 153.4,228.3 85.6,196.2" fill="#568da5" stroke-width="1.7" opacity=".8"/><polygon points="186.5,213.5 229.6,193.1 229.6,196.1 186.5,216.5" fill="#568da5" stroke-width="1.7" opacity=".8"/><path d="M99.47999999999999 205.91000000000003l13 6M188.8 198.51999999999998l14-7" fill="none" stroke="#dfe5de" stroke-width="2" opacity=".55"/><path d="M85 177 L157 214 L157 228 L85 191Z" fill="url(#chipPlant-glass)" stroke="#49443c" stroke-width="2.2"/>
+    <path d="M171 211 L232 180 L232 194 L171 225Z" fill="url(#chipPlant-glass)" stroke="#49443c" stroke-width="2.2"/><line x1="94.9" y1="175.6" x2="94.9" y2="192.4" stroke="#527d87" stroke-width="1.5" /><line x1="105.6" y1="180.7" x2="105.6" y2="197.5" stroke="#527d87" stroke-width="1.5" /><line x1="116.4" y1="185.8" x2="116.4" y2="202.6" stroke="#527d87" stroke-width="1.5" /><line x1="127.2" y1="190.9" x2="127.2" y2="207.7" stroke="#527d87" stroke-width="1.5" /><line x1="138" y1="196" x2="138" y2="212.8" stroke="#527d87" stroke-width="1.5" /><g transform="translate(126 140) scale(0.9)"><g><polygon points="-16,0 0,9 0,20 -16,11" fill="url(#chipPlant-left)" stroke-width="2.4" />
+  <polygon points="0,9 16,0 16,11 0,20" fill="url(#chipPlant-right)" stroke-width="2.4" />
+  <polygon points="0,-9 16,0 0,9 -16,0" fill="url(#chipPlant-top)" stroke-width="2.4" />
+  <polygon points="0,-9 16,0 0,9 -16,0" fill="url(#chipPlant-grain)" stroke-width="0" opacity=".28" stroke="none"/></g>
+  <polygon points="0,-8 10.5,-3 0,2 -10.5,-3" fill="#65766f" stroke-width="2" />
+  <line x1="-6" y1="-3" x2="6" y2="3" stroke="#b9c8bd" stroke-width="1.7" /><line x1="-1" y1="-6" x2="11" y2="0" stroke="#b9c8bd" stroke-width="1.7" /></g><g transform="translate(184 151) scale(0.75)"><g><polygon points="-16,0 0,9 0,20 -16,11" fill="url(#chipPlant-left)" stroke-width="2.4" />
+  <polygon points="0,9 16,0 16,11 0,20" fill="url(#chipPlant-right)" stroke-width="2.4" />
+  <polygon points="0,-9 16,0 0,9 -16,0" fill="url(#chipPlant-top)" stroke-width="2.4" />
+  <polygon points="0,-9 16,0 0,9 -16,0" fill="url(#chipPlant-grain)" stroke-width="0" opacity=".28" stroke="none"/></g>
+  <polygon points="0,-8 10.5,-3 0,2 -10.5,-3" fill="#65766f" stroke-width="2" />
+  <line x1="-6" y1="-3" x2="6" y2="3" stroke="#b9c8bd" stroke-width="1.7" /><line x1="-1" y1="-6" x2="11" y2="0" stroke="#b9c8bd" stroke-width="1.7" /></g><path d="M231 181 C252 172 251 151 231 145" fill="none" stroke="#49443c" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M231 181 C252 172 251 151 231 145" fill="none" stroke="#b7c6c3" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M231 181 C252 172 251 151 231 145" fill="none" stroke="#f1f1e5" stroke-width="2" opacity=".65" stroke-linecap="round"/><path d="M184 231 L211 217 L237 231 L210 246Z" fill="#9caca6" stroke="#49443c" stroke-width="2.5"/>
+    <path d="M184 231v10l26 14v-9Z" fill="#758b85" stroke="#49443c" stroke-width="2.3"/>
+    <path d="M210 246l27-15v10l-27 14Z" fill="#617a75" stroke="#49443c" stroke-width="2.3"/><defs><clipPath id="chipPlant-wafer"><ellipse cx="211" cy="229" rx="23" ry="11"/></clipPath></defs>
+  <ellipse cx="211" cy="229" rx="23" ry="11" fill="url(#chipPlant-glass)" stroke-width="3" />
+  <g clip-path="url(#chipPlant-wafer)" stroke="#438ea5" stroke-width="1.2" opacity=".75">
+  <path d="M175 218l15.399999999999999 22M211 218l-15.399999999999999 22"/><path d="M184 218l15.399999999999999 22M220 218l-15.399999999999999 22"/><path d="M193 218l15.399999999999999 22M229 218l-15.399999999999999 22"/><path d="M202 218l15.399999999999999 22M238 218l-15.399999999999999 22"/><path d="M211 218l15.399999999999999 22M247 218l-15.399999999999999 22"/>
+  </g>
+  <ellipse cx="206.9" cy="226.3" rx="8" ry="2" fill="#e8fffb" stroke-width="0" opacity=".7"/><g transform="translate(157 143)"><polygon points="-17,0 0,-9 17,0 0,9" fill="#6bb7ce" stroke-width="2.2" />
+    <path d="M-23-3l-7-4M-23 4l-7 4M23-3l7-4M23 4l7 4M-7-11v-7M7-11v-7" stroke="#49443c" stroke-width="2.4"/></g></g>
+</svg>
